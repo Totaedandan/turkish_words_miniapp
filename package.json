@@ -1,0 +1,30 @@
+{
+  "name": "turkish-hotel-app",
+  "version": "1.0.0",
+  "description": "Telegram Mini App for learning Turkish phrases for hotel work",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../bot && npm install",
+    "start-backend": "cd backend && npm start",
+    "start-bot": "cd bot && npm start",
+    "dev-backend": "cd backend && npm run dev",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "telegram",
+    "mini-app",
+    "turkish",
+    "language-learning",
+    "hotel",
+    "phrases"
+  ],
+  "author": "Turkish Hotel Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/turkish-hotel-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/turkish-hotel-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/turkish-hotel-app#readme"
+}

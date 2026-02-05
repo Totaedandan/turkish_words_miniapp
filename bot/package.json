@@ -1,0 +1,13 @@
+{
+  "name": "turkish-hotel-bot",
+  "version": "1.0.0",
+  "description": "Telegram Bot for Turkish Hotel Phrases Mini App",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "dotenv": "^16.3.1"
+  }
+}

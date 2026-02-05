@@ -1,0 +1,6511 @@
+[
+  {
+    "id": 1,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "Merhaba!",
+    "transliteration": "Мерхаба",
+    "ru": "Привет!",
+    "kz": "Сәлем!",
+    "tags": [
+      "greeting",
+      "basic"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 2,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "Günaydın!",
+    "transliteration": "Гюнай_dyn",
+    "ru": "Доброе утро!",
+    "kz": "Қайырлы таң!",
+    "tags": [
+      "greeting",
+      "morning"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 3,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "İyi günler!",
+    "transliteration": "Ийи гюнлер",
+    "ru": "Добрый день!",
+    "kz": "Қайырлы күн!",
+    "tags": [
+      "greeting",
+      "day"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 4,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "İyi akşamlar!",
+    "transliteration": "Ийи ак_шамлар",
+    "ru": "Добрый вечер!",
+    "kz": "Қайырлы кеш!",
+    "tags": [
+      "greeting",
+      "evening"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 5,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "İyi geceler!",
+    "transliteration": "Ийи гечелер",
+    "ru": "Спокойной ночи!",
+    "kz": "Қайырлы түн!",
+    "tags": [
+      "greeting",
+      "night"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 6,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "Hoşça kal!",
+    "transliteration": "Хо_шка кал",
+    "ru": "Пока! (остающемуся)",
+    "kz": "Сау бол!",
+    "tags": [
+      "goodbye"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 7,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "Güle güle!",
+    "transliteration": "Гюле гюле",
+    "ru": "Пока! (уходящему)",
+    "kz": "Сау бол!",
+    "tags": [
+      "goodbye"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 8,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "Nasılsınız?",
+    "transliteration": "Насылсыныз",
+    "ru": "Как вы?",
+    "kz": "Қалыңыз қалай?",
+    "tags": [
+      "greeting",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 9,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "İyiyim, teşekkürler.",
+    "transliteration": "Ийийим те_шеккюрлер",
+    "ru": "Хорошо, спасибо.",
+    "kz": "Жақсымын, рахмет.",
+    "tags": [
+      "greeting",
+      "response"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 10,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "Benim adım…",
+    "transliteration": "Беним адым",
+    "ru": "Меня зовут…",
+    "kz": "Менің атым…",
+    "tags": [
+      "introduction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 11,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "Tanıştığımıza memnun oldum.",
+    "transliteration": "Таныштыгымыза меннун олдум",
+    "ru": "Приятно познакомиться.",
+    "kz": "Танысқаныма қуаныштымын.",
+    "tags": [
+      "introduction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 12,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "Görüşürüz!",
+    "transliteration": "Гёрю_шюриз",
+    "ru": "Увидимся!",
+    "kz": "Көріскенше!",
+    "tags": [
+      "goodbye"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 13,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "Kendinize iyi bakın!",
+    "transliteration": "Кендинизе ийи бакын",
+    "ru": "Берегите себя!",
+    "kz": "Өзіңізге қамқорлық жасаңыз!",
+    "tags": [
+      "goodbye"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 14,
+    "position": "ALL",
+    "section": "life",
+    "category": "Приветствия",
+    "type": "phrase",
+    "turkish": "İyi yolculuklar!",
+    "transliteration": "Ийи ёлкулуклар",
+    "ru": "Счастливого пути!",
+    "kz": "Жақсы жол!",
+    "tags": [
+      "goodbye",
+      "travel"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F44B.svg"
+  },
+  {
+    "id": 15,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Lütfen.",
+    "transliteration": "Лютефен",
+    "ru": "Пожалуйста (просьба).",
+    "kz": "Өтінемін.",
+    "tags": [
+      "polite",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 16,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Teşekkür ederim.",
+    "transliteration": "Те_шеккюр эдерим",
+    "ru": "Спасибо.",
+    "kz": "Рахмет.",
+    "tags": [
+      "polite",
+      "thanks"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 17,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Rica ederim.",
+    "transliteration": "Ри_ка эдерим",
+    "ru": "Пожалуйста (ответ).",
+    "kz": "Оқасы жоқ.",
+    "tags": [
+      "polite",
+      "response"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 18,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Afedersiniz.",
+    "transliteration": "Афедерсиниз",
+    "ru": "Извините.",
+    "kz": "Кешіріңіз.",
+    "tags": [
+      "polite",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 19,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Özür dilerim.",
+    "transliteration": "Озюр дилерим",
+    "ru": "Прошу прощения.",
+    "kz": "Кешірім сұраймын.",
+    "tags": [
+      "polite",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 20,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Evet.",
+    "transliteration": "Эвет",
+    "ru": "Да.",
+    "kz": "Иә.",
+    "tags": [
+      "response",
+      "yes"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 21,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Hayır.",
+    "transliteration": "Хайыр",
+    "ru": "Нет.",
+    "kz": "Жоқ.",
+    "tags": [
+      "response",
+      "no"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 22,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Tamam.",
+    "transliteration": "Тамам",
+    "ru": "Хорошо / Окей.",
+    "kz": "Жарайды.",
+    "tags": [
+      "response",
+      "agreement"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 23,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Anladım.",
+    "transliteration": "Анладым",
+    "ru": "Понял(а).",
+    "kz": "Түсіндім.",
+    "tags": [
+      "understanding"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 24,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Anlamadım.",
+    "transliteration": "Анламадым",
+    "ru": "Не понял(а).",
+    "kz": "Түсінбедім.",
+    "tags": [
+      "understanding"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 25,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Tekrar eder misiniz?",
+    "transliteration": "Текрар эдер мисиниз",
+    "ru": "Повторите, пожалуйста.",
+    "kz": "Қайталайсыз ба?",
+    "tags": [
+      "request",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 26,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Daha yavaş lütfen.",
+    "transliteration": "Даха яваш лютефен",
+    "ru": "Помедленнее, пожалуйста.",
+    "kz": "Баяуырақ, өтінемін.",
+    "tags": [
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 27,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Türkçe bilmiyorum.",
+    "transliteration": "Тюркче билми_ёрум",
+    "ru": "Я не знаю турецкий.",
+    "kz": "Мен түрікше білмеймін.",
+    "tags": [
+      "language"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 28,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Rusça/Kazakça biliyor musunuz?",
+    "transliteration": "Русча/Казакча били_ёр мусунуз",
+    "ru": "Вы говорите по-русски/казахски?",
+    "kz": "Орысша/қазақша білесіз бе?",
+    "tags": [
+      "language",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 29,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Yardımcı olur musunuz?",
+    "transliteration": "Ярдымдж олур мусунуз",
+    "ru": "Поможете мне?",
+    "kz": "Көмектесесіз бе?",
+    "tags": [
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 30,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Bir şey sorabilir miyim?",
+    "transliteration": "Бир шей сорабилир ми_йим",
+    "ru": "Можно спросить?",
+    "kz": "Сұрасам бола ма?",
+    "tags": [
+      "request",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 31,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Sorun değil.",
+    "transliteration": "Сорун дейил",
+    "ru": "Нет проблем.",
+    "kz": "Мәселе емес.",
+    "tags": [
+      "response"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 32,
+    "position": "ALL",
+    "section": "life",
+    "category": "Вежливость",
+    "type": "phrase",
+    "turkish": "Lütfen bekleyin.",
+    "transliteration": "Лютефен бекле_йин",
+    "ru": "Пожалуйста, подождите.",
+    "kz": "Күте тұрыңыз, өтінемін.",
+    "tags": [
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 33,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "sıfır",
+    "transliteration": "Сыфыр",
+    "ru": "ноль",
+    "kz": "нөл",
+    "tags": [
+      "number",
+      "0"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 34,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "bir",
+    "transliteration": "Бир",
+    "ru": "один",
+    "kz": "бір",
+    "tags": [
+      "number",
+      "1"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 35,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "iki",
+    "transliteration": "Ики",
+    "ru": "два",
+    "kz": "екі",
+    "tags": [
+      "number",
+      "2"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 36,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "üç",
+    "transliteration": "Юч",
+    "ru": "три",
+    "kz": "үш",
+    "tags": [
+      "number",
+      "3"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 37,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "dört",
+    "transliteration": "Дёрт",
+    "ru": "четыре",
+    "kz": "төрт",
+    "tags": [
+      "number",
+      "4"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 38,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "beş",
+    "transliteration": "Беш",
+    "ru": "пять",
+    "kz": "бес",
+    "tags": [
+      "number",
+      "5"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 39,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "altı",
+    "transliteration": "Алты",
+    "ru": "шесть",
+    "kz": "алты",
+    "tags": [
+      "number",
+      "6"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 40,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "yedi",
+    "transliteration": "Еди",
+    "ru": "семь",
+    "kz": "жеті",
+    "tags": [
+      "number",
+      "7"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 41,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "sekiz",
+    "transliteration": "Секиз",
+    "ru": "восемь",
+    "kz": "сегіз",
+    "tags": [
+      "number",
+      "8"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 42,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "dokuz",
+    "transliteration": "Докуз",
+    "ru": "девять",
+    "kz": "тоғыз",
+    "tags": [
+      "number",
+      "9"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 43,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "on",
+    "transliteration": "Он",
+    "ru": "десять",
+    "kz": "он",
+    "tags": [
+      "number",
+      "10"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 44,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "yirmi",
+    "transliteration": "Ерми",
+    "ru": "двадцать",
+    "kz": "жиырма",
+    "tags": [
+      "number",
+      "20"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 45,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "otuz",
+    "transliteration": "Отуз",
+    "ru": "тридцать",
+    "kz": "отыз",
+    "tags": [
+      "number",
+      "30"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 46,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "kırk",
+    "transliteration": "Кырк",
+    "ru": "сорок",
+    "kz": "қырық",
+    "tags": [
+      "number",
+      "40"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 47,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "elli",
+    "transliteration": "Элли",
+    "ru": "пятьдесят",
+    "kz": "елу",
+    "tags": [
+      "number",
+      "50"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 48,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "altmış",
+    "transliteration": "Альтмыш",
+    "ru": "шестьдесят",
+    "kz": "алпыс",
+    "tags": [
+      "number",
+      "60"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 49,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "yetmiş",
+    "transliteration": "Етмиш",
+    "ru": "семьдесят",
+    "kz": "жетпіс",
+    "tags": [
+      "number",
+      "70"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 50,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "seksen",
+    "transliteration": "Сексен",
+    "ru": "восемьдесят",
+    "kz": "сексен",
+    "tags": [
+      "number",
+      "80"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 51,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "doksan",
+    "transliteration": "Доксан",
+    "ru": "девяносто",
+    "kz": "тоқсан",
+    "tags": [
+      "number",
+      "90"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 52,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "yüz",
+    "transliteration": "Юз",
+    "ru": "сто",
+    "kz": "жүз",
+    "tags": [
+      "number",
+      "100"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 53,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "word",
+    "turkish": "bin",
+    "transliteration": "Бин",
+    "ru": "тысяча",
+    "kz": "мың",
+    "tags": [
+      "number",
+      "1000"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 54,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "phrase",
+    "turkish": "Kaç?",
+    "transliteration": "Кач",
+    "ru": "Сколько?",
+    "kz": "Қанша?",
+    "tags": [
+      "question",
+      "quantity"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 55,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "phrase",
+    "turkish": "Bir tane.",
+    "transliteration": "Бир тане",
+    "ru": "Один (штука).",
+    "kz": "Бір дана.",
+    "tags": [
+      "quantity"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 56,
+    "position": "ALL",
+    "section": "life",
+    "category": "Числа",
+    "type": "phrase",
+    "turkish": "İki tane.",
+    "transliteration": "Ики тане",
+    "ru": "Два (штуки).",
+    "kz": "Екі дана.",
+    "tags": [
+      "quantity"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F522.svg"
+  },
+  {
+    "id": 57,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "word",
+    "turkish": "bugün",
+    "transliteration": "Бугюн",
+    "ru": "сегодня",
+    "kz": "бүгін",
+    "tags": [
+      "time",
+      "day"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 58,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "word",
+    "turkish": "yarın",
+    "transliteration": "Ярын",
+    "ru": "завтра",
+    "kz": "ертең",
+    "tags": [
+      "time",
+      "day"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 59,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "word",
+    "turkish": "dün",
+    "transliteration": "Дюн",
+    "ru": "вчера",
+    "kz": "кеше",
+    "tags": [
+      "time",
+      "day"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 60,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "word",
+    "turkish": "şimdi",
+    "transliteration": "Шимди",
+    "ru": "сейчас",
+    "kz": "қазір",
+    "tags": [
+      "time",
+      "now"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 61,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "word",
+    "turkish": "saat",
+    "transliteration": "Саат",
+    "ru": "время/час",
+    "kz": "сағат",
+    "tags": [
+      "time"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 62,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "word",
+    "turkish": "dakika",
+    "transliteration": "Дакика",
+    "ru": "минута",
+    "kz": "минут",
+    "tags": [
+      "time"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 63,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "word",
+    "turkish": "sabah",
+    "transliteration": "Сабах",
+    "ru": "утро",
+    "kz": "таң",
+    "tags": [
+      "time",
+      "morning"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 64,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "word",
+    "turkish": "öğle",
+    "transliteration": "О_гле",
+    "ru": "полдень",
+    "kz": "түс",
+    "tags": [
+      "time",
+      "noon"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 65,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "word",
+    "turkish": "akşam",
+    "transliteration": "Ак_шам",
+    "ru": "вечер",
+    "kz": "кеш",
+    "tags": [
+      "time",
+      "evening"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 66,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "word",
+    "turkish": "gece",
+    "transliteration": "Гече",
+    "ru": "ночь",
+    "kz": "түн",
+    "tags": [
+      "time",
+      "night"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 67,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "phrase",
+    "turkish": "Saat kaç?",
+    "transliteration": "Саат кач",
+    "ru": "Который час?",
+    "kz": "Сағат нешеде?",
+    "tags": [
+      "time",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 68,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "phrase",
+    "turkish": "Saat 7'de.",
+    "transliteration": "Саат едэ",
+    "ru": "В 7 часов.",
+    "kz": "Сағат 7-де.",
+    "tags": [
+      "time"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 69,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "phrase",
+    "turkish": "Bir dakika lütfen.",
+    "transliteration": "Бир дакика лютефен",
+    "ru": "Одну минуту, пожалуйста.",
+    "kz": "Бір минут, өтінемін.",
+    "tags": [
+      "time",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 70,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "phrase",
+    "turkish": "Hemen geliyorum.",
+    "transliteration": "Хемен гели_ёрум",
+    "ru": "Сейчас приду.",
+    "kz": "Қазір келемін.",
+    "tags": [
+      "time"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 71,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "phrase",
+    "turkish": "Biraz sonra.",
+    "transliteration": "Бираз сонра",
+    "ru": "Чуть позже.",
+    "kz": "Сәл кейін.",
+    "tags": [
+      "time"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 72,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "phrase",
+    "turkish": "Bugün açık mı?",
+    "transliteration": "Бугюн ачык мы",
+    "ru": "Сегодня открыто?",
+    "kz": "Бүгін ашық па?",
+    "tags": [
+      "time",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 73,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "phrase",
+    "turkish": "Saat kaçta açılıyor?",
+    "transliteration": "Саат качта ачылы_ёр",
+    "ru": "Во сколько открывается?",
+    "kz": "Сағат нешеде ашылады?",
+    "tags": [
+      "time",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 74,
+    "position": "ALL",
+    "section": "life",
+    "category": "Время",
+    "type": "phrase",
+    "turkish": "Saat kaçta kapanıyor?",
+    "transliteration": "Саат качта капаны_ёр",
+    "ru": "Во сколько закрывается?",
+    "kz": "Сағат нешеде жабылады?",
+    "tags": [
+      "time",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/23F0.svg"
+  },
+  {
+    "id": 75,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "word",
+    "turkish": "sağ",
+    "transliteration": "Саг",
+    "ru": "право",
+    "kz": "оң",
+    "tags": [
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 76,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "word",
+    "turkish": "sol",
+    "transliteration": "Сол",
+    "ru": "лево",
+    "kz": "сол",
+    "tags": [
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 77,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "word",
+    "turkish": "düz",
+    "transliteration": "Дюз",
+    "ru": "прямо",
+    "kz": "тікелей",
+    "tags": [
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 78,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "word",
+    "turkish": "yakın",
+    "transliteration": "Якын",
+    "ru": "близко",
+    "kz": "жақын",
+    "tags": [
+      "distance"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 79,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "word",
+    "turkish": "uzak",
+    "transliteration": "Узак",
+    "ru": "далеко",
+    "kz": "алыс",
+    "tags": [
+      "distance"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 80,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "word",
+    "turkish": "burada",
+    "transliteration": "Бурада",
+    "ru": "здесь",
+    "kz": "осында",
+    "tags": [
+      "location"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 81,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "word",
+    "turkish": "orada",
+    "transliteration": "Орада",
+    "ru": "там",
+    "kz": "онда",
+    "tags": [
+      "location"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 82,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "word",
+    "turkish": "yukarı",
+    "transliteration": "Юкары",
+    "ru": "вверх",
+    "kz": "жоғары",
+    "tags": [
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 83,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "word",
+    "turkish": "aşağı",
+    "transliteration": "Ашагы",
+    "ru": "вниз",
+    "kz": "төмен",
+    "tags": [
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 84,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "phrase",
+    "turkish": "Nerede?",
+    "transliteration": "Нереде",
+    "ru": "Где?",
+    "kz": "Қайда?",
+    "tags": [
+      "question",
+      "location"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 85,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "phrase",
+    "turkish": "Sağa dönün.",
+    "transliteration": "Сага дёнюн",
+    "ru": "Поверните направо.",
+    "kz": "Оңға бұрылыңыз.",
+    "tags": [
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 86,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "phrase",
+    "turkish": "Sola dönün.",
+    "transliteration": "Сола дёнюн",
+    "ru": "Поверните налево.",
+    "kz": "Солға бұрылыңыз.",
+    "tags": [
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 87,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "phrase",
+    "turkish": "Düz gidin.",
+    "transliteration": "Дюз гидин",
+    "ru": "Идите прямо.",
+    "kz": "Тікелей жүріңіз.",
+    "tags": [
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 88,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "phrase",
+    "turkish": "Yakın mı?",
+    "transliteration": "Якын мы",
+    "ru": "Это близко?",
+    "kz": "Жақын ба?",
+    "tags": [
+      "question",
+      "distance"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 89,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "phrase",
+    "turkish": "Haritada gösterebilir misiniz?",
+    "transliteration": "Харитада госьтеребилир мисиниз",
+    "ru": "Можете показать на карте?",
+    "kz": "Картадан көрсетіп бере аласыз ба?",
+    "tags": [
+      "request",
+      "map"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 90,
+    "position": "ALL",
+    "section": "life",
+    "category": "Направления",
+    "type": "phrase",
+    "turkish": "Buraya nasıl gidebilirim?",
+    "transliteration": "Бурая насыл гидебилирим",
+    "ru": "Как мне сюда добраться?",
+    "kz": "Мұнда қалай баруға болады?",
+    "tags": [
+      "question",
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 91,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "word",
+    "turkish": "otobüs",
+    "transliteration": "Отобюс",
+    "ru": "автобус",
+    "kz": "автобус",
+    "tags": [
+      "transport"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 92,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "word",
+    "turkish": "durak",
+    "transliteration": "Дурак",
+    "ru": "остановка",
+    "kz": "аялдама",
+    "tags": [
+      "transport"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 93,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "word",
+    "turkish": "taksi",
+    "transliteration": "Такси",
+    "ru": "такси",
+    "kz": "такси",
+    "tags": [
+      "transport"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 94,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "word",
+    "turkish": "havaalanı",
+    "transliteration": "Хавааланы",
+    "ru": "аэропорт",
+    "kz": "әуежай",
+    "tags": [
+      "transport",
+      "airport"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 95,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "word",
+    "turkish": "bilet",
+    "transliteration": "Билет",
+    "ru": "билет",
+    "kz": "билет",
+    "tags": [
+      "transport"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 96,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "word",
+    "turkish": "tren",
+    "transliteration": "Трен",
+    "ru": "поезд",
+    "kz": "пойыз",
+    "tags": [
+      "transport"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 97,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "word",
+    "turkish": "metro",
+    "transliteration": "Метро",
+    "ru": "метро",
+    "kz": "метро",
+    "tags": [
+      "transport"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 98,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "word",
+    "turkish": "vapur",
+    "transliteration": "Вапур",
+    "ru": "паром",
+    "kz": "паром",
+    "tags": [
+      "transport"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 99,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "phrase",
+    "turkish": "Otobüs durağı nerede?",
+    "transliteration": "Отобюс дурагы нереде",
+    "ru": "Где автобусная остановка?",
+    "kz": "Автобус аялдамасы қайда?",
+    "tags": [
+      "transport",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 100,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "phrase",
+    "turkish": "Taksi çağırabilir misiniz?",
+    "transliteration": "Такси чагырабилир мисиниз",
+    "ru": "Можете вызвать такси?",
+    "kz": "Такси шақырып бере аласыз ба?",
+    "tags": [
+      "transport",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 101,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "phrase",
+    "turkish": "Havaalanına gitmek istiyorum.",
+    "transliteration": "Хавааланына гитмек истийорум",
+    "ru": "Я хочу в аэропорт.",
+    "kz": "Әуежайға барғым келеді.",
+    "tags": [
+      "transport",
+      "airport"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 102,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "phrase",
+    "turkish": "Bilet ne kadar?",
+    "transliteration": "Билет не кадар",
+    "ru": "Сколько стоит билет?",
+    "kz": "Билет қанша тұрады?",
+    "tags": [
+      "transport",
+      "question",
+      "price"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 103,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "phrase",
+    "turkish": "Bu otobüs nereye gidiyor?",
+    "transliteration": "Бу отобюс нере_е гиди_ёр",
+    "ru": "Куда едет этот автобус?",
+    "kz": "Бұл автобус қайда барады?",
+    "tags": [
+      "transport",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 104,
+    "position": "ALL",
+    "section": "life",
+    "category": "Транспорт",
+    "type": "phrase",
+    "turkish": "Şuraya gitmek istiyorum.",
+    "transliteration": "Шурая гитмек истийорум",
+    "ru": "Я хочу поехать сюда.",
+    "kz": "Мына жерге барғым келеді.",
+    "tags": [
+      "transport"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F68C.svg"
+  },
+  {
+    "id": 105,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "word",
+    "turkish": "para",
+    "transliteration": "Пара",
+    "ru": "деньги",
+    "kz": "ақша",
+    "tags": [
+      "money"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 106,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "word",
+    "turkish": "fiyat",
+    "transliteration": "Фият",
+    "ru": "цена",
+    "kz": "баға",
+    "tags": [
+      "price"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 107,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "word",
+    "turkish": "indirim",
+    "transliteration": "Индирим",
+    "ru": "скидка",
+    "kz": "жеңілдік",
+    "tags": [
+      "discount"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 108,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "word",
+    "turkish": "kasa",
+    "transliteration": "Каса",
+    "ru": "касса",
+    "kz": "касса",
+    "tags": [
+      "shop"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 109,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "word",
+    "turkish": "fiş",
+    "transliteration": "Фиш",
+    "ru": "чек",
+    "kz": "чек",
+    "tags": [
+      "receipt"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 110,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "word",
+    "turkish": "kredi kartı",
+    "transliteration": "Креди карты",
+    "ru": "банковская карта",
+    "kz": "банк картасы",
+    "tags": [
+      "payment"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 111,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "word",
+    "turkish": "nakit",
+    "transliteration": "Накит",
+    "ru": "наличные",
+    "kz": "қолма-қол",
+    "tags": [
+      "payment",
+      "cash"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 112,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "word",
+    "turkish": "market",
+    "transliteration": "Маркет",
+    "ru": "магазин",
+    "kz": "дүкен",
+    "tags": [
+      "shop"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 113,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "phrase",
+    "turkish": "Bu ne kadar?",
+    "transliteration": "Бу не кадар",
+    "ru": "Сколько это стоит?",
+    "kz": "Бұл қанша?",
+    "tags": [
+      "shop",
+      "question",
+      "price"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 114,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "phrase",
+    "turkish": "İndirim var mı?",
+    "transliteration": "Индирим вар мы",
+    "ru": "Есть скидка?",
+    "kz": "Жеңілдік бар ма?",
+    "tags": [
+      "shop",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 115,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "phrase",
+    "turkish": "Kredi kartı geçerli mi?",
+    "transliteration": "Креди карты гечерли ми",
+    "ru": "Можно картой?",
+    "kz": "Картамен төлеуге бола ма?",
+    "tags": [
+      "payment",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 116,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "phrase",
+    "turkish": "Nakit ödeyeceğim.",
+    "transliteration": "Накит оде_ечегим",
+    "ru": "Я заплачу наличными.",
+    "kz": "Қолма-қол төлеймін.",
+    "tags": [
+      "payment"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 117,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "phrase",
+    "turkish": "Fiş alabilir miyim?",
+    "transliteration": "Фиш ала_билир ми_йим",
+    "ru": "Можно чек?",
+    "kz": "Чек алсам бола ма?",
+    "tags": [
+      "shop",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 118,
+    "position": "ALL",
+    "section": "life",
+    "category": "Магазин",
+    "type": "phrase",
+    "turkish": "Daha ucuzu var mı?",
+    "transliteration": "Даха уджузы вар мы",
+    "ru": "Есть подешевле?",
+    "kz": "Арзаны бар ма?",
+    "tags": [
+      "shop",
+      "question",
+      "price"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6D2.svg"
+  },
+  {
+    "id": 119,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "su",
+    "transliteration": "Су",
+    "ru": "вода",
+    "kz": "су",
+    "tags": [
+      "drink",
+      "water"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 120,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "çay",
+    "transliteration": "Чай",
+    "ru": "чай",
+    "kz": "шай",
+    "tags": [
+      "drink",
+      "tea"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 121,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "kahve",
+    "transliteration": "Кахве",
+    "ru": "кофе",
+    "kz": "кофе",
+    "tags": [
+      "drink",
+      "coffee"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 122,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "ekmek",
+    "transliteration": "Экмек",
+    "ru": "хлеб",
+    "kz": "нан",
+    "tags": [
+      "food",
+      "bread"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 123,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "tavuk",
+    "transliteration": "Тавук",
+    "ru": "курица",
+    "kz": "тауық",
+    "tags": [
+      "food",
+      "meat"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 124,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "balık",
+    "transliteration": "ba-lyk",
+    "ru": "рыба",
+    "kz": "балық",
+    "tags": [
+      "food",
+      "fish"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 125,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "et",
+    "transliteration": "et",
+    "ru": "мясо",
+    "kz": "ет",
+    "tags": [
+      "food",
+      "meat"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 126,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "sebze",
+    "transliteration": "seb-ze",
+    "ru": "овощи",
+    "kz": "көкөніс",
+    "tags": [
+      "food",
+      "vegetables"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 127,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "meyve",
+    "transliteration": "mey-ve",
+    "ru": "фрукты",
+    "kz": "жеміс",
+    "tags": [
+      "food",
+      "fruits"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 128,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "tatlı",
+    "transliteration": "tat-ly",
+    "ru": "десерт",
+    "kz": "тәтті",
+    "tags": [
+      "food",
+      "dessert"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 129,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "menü",
+    "transliteration": "me-ny",
+    "ru": "меню",
+    "kz": "мәзір",
+    "tags": [
+      "food",
+      "menu"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 130,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "kahvaltı",
+    "transliteration": "kah-val-ty",
+    "ru": "завтрак",
+    "kz": "таңғы ас",
+    "tags": [
+      "food",
+      "breakfast"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 131,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "öğle yemeği",
+    "transliteration": "o-le ye-me-i",
+    "ru": "обед",
+    "kz": "түскі ас",
+    "tags": [
+      "food",
+      "lunch"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 132,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "word",
+    "turkish": "akşam yemeği",
+    "transliteration": "ak-sham ye-me-i",
+    "ru": "ужин",
+    "kz": "кешкі ас",
+    "tags": [
+      "food",
+      "dinner"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 133,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "phrase",
+    "turkish": "Su alabilir miyim?",
+    "transliteration": "su a-la-bi-lir mi-yim",
+    "ru": "Можно воды?",
+    "kz": "Су алсам бола ма?",
+    "tags": [
+      "food",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 134,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "phrase",
+    "turkish": "Acılı mı?",
+    "transliteration": "a-jy-ly my",
+    "ru": "Острое?",
+    "kz": "Ащы ма?",
+    "tags": [
+      "food",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 135,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "phrase",
+    "turkish": "Şekersiz lütfen.",
+    "transliteration": "she-ker-siz lyut-fen",
+    "ru": "Без сахара, пожалуйста.",
+    "kz": "Қантсыз, өтінемін.",
+    "tags": [
+      "food",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 136,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "phrase",
+    "turkish": "Hesap lütfen.",
+    "transliteration": "he-sap lyut-fen",
+    "ru": "Счёт, пожалуйста.",
+    "kz": "Есеп, өтінемін.",
+    "tags": [
+      "food",
+      "bill"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 137,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "phrase",
+    "turkish": "Afiyet olsun!",
+    "transliteration": "a-fi-yet ol-sun",
+    "ru": "Приятного аппетита!",
+    "kz": "Ас болсын!",
+    "tags": [
+      "food",
+      "wish"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 138,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "phrase",
+    "turkish": "Bunu istemiyorum.",
+    "transliteration": "bu-nu is-te-mi-yo-rum",
+    "ru": "Я это не хочу.",
+    "kz": "Мұны қаламаймын.",
+    "tags": [
+      "food"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 139,
+    "position": "ALL",
+    "section": "life",
+    "category": "Еда и напитки",
+    "type": "phrase",
+    "turkish": "Sade kahve lütfen.",
+    "transliteration": "sa-de kah-ve lyut-fen",
+    "ru": "Чёрный кофе, пожалуйста.",
+    "kz": "Қара кофе, өтінемін.",
+    "tags": [
+      "drink",
+      "coffee"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 140,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "word",
+    "turkish": "eczane",
+    "transliteration": "ej-za-ne",
+    "ru": "аптека",
+    "kz": "дәріхана",
+    "tags": [
+      "health",
+      "pharmacy"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 141,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "word",
+    "turkish": "doktor",
+    "transliteration": "dok-tor",
+    "ru": "врач",
+    "kz": "дәрігер",
+    "tags": [
+      "health",
+      "doctor"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 142,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "word",
+    "turkish": "hastane",
+    "transliteration": "has-ta-ne",
+    "ru": "больница",
+    "kz": "аурухана",
+    "tags": [
+      "health",
+      "hospital"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 143,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "word",
+    "turkish": "ilaç",
+    "transliteration": "i-lach",
+    "ru": "лекарство",
+    "kz": "дәрі",
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 144,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "word",
+    "turkish": "ağrı",
+    "transliteration": "a-ry",
+    "ru": "боль",
+    "kz": "ауырсыну",
+    "tags": [
+      "health",
+      "pain"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 145,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "word",
+    "turkish": "baş",
+    "transliteration": "bash",
+    "ru": "голова",
+    "kz": "бас",
+    "tags": [
+      "body",
+      "head"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 146,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "word",
+    "turkish": "diş",
+    "transliteration": "dish",
+    "ru": "зуб",
+    "kz": "тіс",
+    "tags": [
+      "body",
+      "tooth"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 147,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "word",
+    "turkish": "karın",
+    "transliteration": "ka-ryn",
+    "ru": "живот",
+    "kz": "іш",
+    "tags": [
+      "body",
+      "stomach"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 148,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "phrase",
+    "turkish": "Eczane nerede?",
+    "transliteration": "ej-za-ne ne-re-de",
+    "ru": "Где аптека?",
+    "kz": "Дәріхана қайда?",
+    "tags": [
+      "health",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 149,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "phrase",
+    "turkish": "Doktor lazım.",
+    "transliteration": "dok-tor la-zym",
+    "ru": "Нужен врач.",
+    "kz": "Дәрігер керек.",
+    "tags": [
+      "health",
+      "urgent"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 150,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "phrase",
+    "turkish": "Başım ağrıyor.",
+    "transliteration": "ba-shym a-ry-yor",
+    "ru": "У меня болит голова.",
+    "kz": "Басым ауырып тұр.",
+    "tags": [
+      "health",
+      "pain"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 151,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "phrase",
+    "turkish": "Alerjim var.",
+    "transliteration": "a-ler-jim var",
+    "ru": "У меня аллергия.",
+    "kz": "Менде аллергия бар.",
+    "tags": [
+      "health"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 152,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "phrase",
+    "turkish": "İyi değilim.",
+    "transliteration": "i-yi de-i-lim",
+    "ru": "Мне плохо.",
+    "kz": "Өзімді жаман сезініп тұрмын.",
+    "tags": [
+      "health"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 153,
+    "position": "ALL",
+    "section": "life",
+    "category": "Здоровье и аптека",
+    "type": "phrase",
+    "turkish": "Ateşim var.",
+    "transliteration": "a-te-shim var",
+    "ru": "У меня температура.",
+    "kz": "Дене қызуым бар.",
+    "tags": [
+      "health"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F48A.svg"
+  },
+  {
+    "id": 154,
+    "position": "ALL",
+    "section": "life",
+    "category": "Экстренно",
+    "type": "word",
+    "turkish": "yardım",
+    "transliteration": "yar-dym",
+    "ru": "помощь",
+    "kz": "көмек",
+    "tags": [
+      "emergency",
+      "help"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 155,
+    "position": "ALL",
+    "section": "life",
+    "category": "Экстренно",
+    "type": "word",
+    "turkish": "polis",
+    "transliteration": "po-lis",
+    "ru": "полиция",
+    "kz": "полиция",
+    "tags": [
+      "emergency",
+      "police"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 156,
+    "position": "ALL",
+    "section": "life",
+    "category": "Экстренно",
+    "type": "word",
+    "turkish": "ambulans",
+    "transliteration": "am-bu-lans",
+    "ru": "скорая помощь",
+    "kz": "жедел жәрдем",
+    "tags": [
+      "emergency",
+      "ambulance"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 157,
+    "position": "ALL",
+    "section": "life",
+    "category": "Экстренно",
+    "type": "word",
+    "turkish": "yangın",
+    "transliteration": "yan-yn",
+    "ru": "пожар",
+    "kz": "өрт",
+    "tags": [
+      "emergency",
+      "fire"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 158,
+    "position": "ALL",
+    "section": "life",
+    "category": "Экстренно",
+    "type": "word",
+    "turkish": "tehlike",
+    "transliteration": "teh-li-ke",
+    "ru": "опасность",
+    "kz": "қауіп",
+    "tags": [
+      "emergency",
+      "danger"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 159,
+    "position": "ALL",
+    "section": "life",
+    "category": "Экстренно",
+    "type": "phrase",
+    "turkish": "Yardım edin!",
+    "transliteration": "yar-dym e-din",
+    "ru": "Помогите!",
+    "kz": "Көмектесіңіз!",
+    "tags": [
+      "emergency",
+      "urgent"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 160,
+    "position": "ALL",
+    "section": "life",
+    "category": "Экстренно",
+    "type": "phrase",
+    "turkish": "Polisi arayın!",
+    "transliteration": "po-li-si a-ra-yyn",
+    "ru": "Вызовите полицию!",
+    "kz": "Полиция шақырыңыз!",
+    "tags": [
+      "emergency",
+      "urgent"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 161,
+    "position": "ALL",
+    "section": "life",
+    "category": "Экстренно",
+    "type": "phrase",
+    "turkish": "Ambulans çağırın!",
+    "transliteration": "am-bu-lans cha-y-ryn",
+    "ru": "Вызовите скорую!",
+    "kz": "Жедел жәрдем шақырыңыз!",
+    "tags": [
+      "emergency",
+      "urgent"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 162,
+    "position": "ALL",
+    "section": "life",
+    "category": "Экстренно",
+    "type": "phrase",
+    "turkish": "Kayboldum.",
+    "transliteration": "kay-bol-dum",
+    "ru": "Я потерялся.",
+    "kz": "Мен адастым.",
+    "tags": [
+      "emergency"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 163,
+    "position": "ALL",
+    "section": "life",
+    "category": "Экстренно",
+    "type": "phrase",
+    "turkish": "Pasaportumu kaybettim.",
+    "transliteration": "pa-sa-por-tu-mu kay-bet-tim",
+    "ru": "Я потерял паспорт.",
+    "kz": "Паспортымды жоғалттым.",
+    "tags": [
+      "emergency"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 164,
+    "position": "ALL",
+    "section": "life",
+    "category": "Связь",
+    "type": "word",
+    "turkish": "telefon",
+    "transliteration": "te-le-fon",
+    "ru": "телефон",
+    "kz": "телефон",
+    "tags": [
+      "communication",
+      "phone"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4DE.svg"
+  },
+  {
+    "id": 165,
+    "position": "ALL",
+    "section": "life",
+    "category": "Связь",
+    "type": "word",
+    "turkish": "numara",
+    "transliteration": "nu-ma-ra",
+    "ru": "номер",
+    "kz": "нөмір",
+    "tags": [
+      "communication",
+      "number"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4DE.svg"
+  },
+  {
+    "id": 166,
+    "position": "ALL",
+    "section": "life",
+    "category": "Связь",
+    "type": "word",
+    "turkish": "internet",
+    "transliteration": "in-ter-net",
+    "ru": "интернет",
+    "kz": "интернет",
+    "tags": [
+      "communication",
+      "internet"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4DE.svg"
+  },
+  {
+    "id": 167,
+    "position": "ALL",
+    "section": "life",
+    "category": "Связь",
+    "type": "word",
+    "turkish": "Wi-Fi",
+    "transliteration": "wi-fi",
+    "ru": "вайфай",
+    "kz": "Wi-Fi",
+    "tags": [
+      "communication",
+      "wifi"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4DE.svg"
+  },
+  {
+    "id": 168,
+    "position": "ALL",
+    "section": "life",
+    "category": "Связь",
+    "type": "word",
+    "turkish": "mesaj",
+    "transliteration": "me-saj",
+    "ru": "сообщение",
+    "kz": "хабарлама",
+    "tags": [
+      "communication",
+      "message"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4DE.svg"
+  },
+  {
+    "id": 169,
+    "position": "ALL",
+    "section": "life",
+    "category": "Связь",
+    "type": "phrase",
+    "turkish": "Beni arayabilir misiniz?",
+    "transliteration": "be-ni a-ra-ya-bi-lir mi-si-niz",
+    "ru": "Можете мне позвонить?",
+    "kz": "Маған қоңырау шала аласыз ба?",
+    "tags": [
+      "communication",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4DE.svg"
+  },
+  {
+    "id": 170,
+    "position": "ALL",
+    "section": "life",
+    "category": "Связь",
+    "type": "phrase",
+    "turkish": "Numaranız nedir?",
+    "transliteration": "nu-ma-ra-nyz ne-dir",
+    "ru": "Какой ваш номер?",
+    "kz": "Нөміріңіз қандай?",
+    "tags": [
+      "communication",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4DE.svg"
+  },
+  {
+    "id": 171,
+    "position": "ALL",
+    "section": "life",
+    "category": "Связь",
+    "type": "phrase",
+    "turkish": "Wi-Fi şifresi nedir?",
+    "transliteration": "wi-fi shif-re-si ne-dir",
+    "ru": "Какой пароль Wi-Fi?",
+    "kz": "Wi-Fi құпиясөзі қандай?",
+    "tags": [
+      "communication",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4DE.svg"
+  },
+  {
+    "id": 172,
+    "position": "ALL",
+    "section": "life",
+    "category": "Связь",
+    "type": "phrase",
+    "turkish": "İnternet çalışmıyor.",
+    "transliteration": "in-ter-net cha-lysh-my-yor",
+    "ru": "Интернет не работает.",
+    "kz": "Интернет жұмыс істемей тұр.",
+    "tags": [
+      "communication",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4DE.svg"
+  },
+  {
+    "id": 173,
+    "position": "ALL",
+    "section": "life",
+    "category": "Связь",
+    "type": "phrase",
+    "turkish": "Mesaj atabilir misiniz?",
+    "transliteration": "me-saj a-ta-bi-lir mi-si-niz",
+    "ru": "Можете написать сообщение?",
+    "kz": "Хабарлама жаза аласыз ба?",
+    "tags": [
+      "communication",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4DE.svg"
+  },
+  {
+    "id": 174,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "word",
+    "turkish": "oda",
+    "transliteration": "o-da",
+    "ru": "комната/номер",
+    "kz": "бөлме",
+    "tags": [
+      "housing",
+      "room"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 175,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "word",
+    "turkish": "anahtar",
+    "transliteration": "a-nah-tar",
+    "ru": "ключ",
+    "kz": "кілт",
+    "tags": [
+      "housing",
+      "key"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 176,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "word",
+    "turkish": "kapı",
+    "transliteration": "ka-py",
+    "ru": "дверь",
+    "kz": "есік",
+    "tags": [
+      "housing",
+      "door"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 177,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "word",
+    "turkish": "banyo",
+    "transliteration": "ban-yo",
+    "ru": "ванная",
+    "kz": "жуынатын бөлме",
+    "tags": [
+      "housing",
+      "bathroom"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 178,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "word",
+    "turkish": "havlu",
+    "transliteration": "hav-lu",
+    "ru": "полотенце",
+    "kz": "сүлгі",
+    "tags": [
+      "housing",
+      "towel"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 179,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "word",
+    "turkish": "yatak",
+    "transliteration": "ya-tak",
+    "ru": "кровать",
+    "kz": "төсек",
+    "tags": [
+      "housing",
+      "bed"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 180,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "word",
+    "turkish": "klima",
+    "transliteration": "kli-ma",
+    "ru": "кондиционер",
+    "kz": "кондиционер",
+    "tags": [
+      "housing",
+      "ac"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 181,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "phrase",
+    "turkish": "Oda numaram…",
+    "transliteration": "o-da nu-ma-ram",
+    "ru": "Номер комнаты…",
+    "kz": "Бөлме нөмірім…",
+    "tags": [
+      "housing"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 182,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "phrase",
+    "turkish": "Anahtarı kaybettim.",
+    "transliteration": "a-nah-ta-ry kay-bet-tim",
+    "ru": "Я потерял ключ.",
+    "kz": "Кілтімді жоғалттым.",
+    "tags": [
+      "housing",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 183,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "phrase",
+    "turkish": "Kapı açılmıyor.",
+    "transliteration": "ka-py a-chyl-my-yor",
+    "ru": "Дверь не открывается.",
+    "kz": "Есік ашылмай тұр.",
+    "tags": [
+      "housing",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 184,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "phrase",
+    "turkish": "Sıcak su yok.",
+    "transliteration": "sy-jak su yok",
+    "ru": "Нет горячей воды.",
+    "kz": "Ыстық су жоқ.",
+    "tags": [
+      "housing",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 185,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "phrase",
+    "turkish": "Klima çalışmıyor.",
+    "transliteration": "kli-ma cha-lysh-my-yor",
+    "ru": "Кондиционер не работает.",
+    "kz": "Кондиционер жұмыс істемейді.",
+    "tags": [
+      "housing",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 186,
+    "position": "ALL",
+    "section": "life",
+    "category": "Жильё",
+    "type": "phrase",
+    "turkish": "Çarşaf değiştirebilir misiniz?",
+    "transliteration": "char-shaf de-ish-ti-re-bi-lir mi-si-niz",
+    "ru": "Можете поменять простыню?",
+    "kz": "Жайманы ауыстыра аласыз ба?",
+    "tags": [
+      "housing",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E0.svg"
+  },
+  {
+    "id": 187,
+    "position": "ALL",
+    "section": "life",
+    "category": "Погода",
+    "type": "word",
+    "turkish": "sıcak",
+    "transliteration": "sy-jak",
+    "ru": "жарко",
+    "kz": "ыстық",
+    "tags": [
+      "weather",
+      "hot"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/2600.svg"
+  },
+  {
+    "id": 188,
+    "position": "ALL",
+    "section": "life",
+    "category": "Погода",
+    "type": "word",
+    "turkish": "soğuk",
+    "transliteration": "so-uk",
+    "ru": "холодно",
+    "kz": "суық",
+    "tags": [
+      "weather",
+      "cold"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/2600.svg"
+  },
+  {
+    "id": 189,
+    "position": "ALL",
+    "section": "life",
+    "category": "Погода",
+    "type": "word",
+    "turkish": "yağmur",
+    "transliteration": "ya-mur",
+    "ru": "дождь",
+    "kz": "жаңбыр",
+    "tags": [
+      "weather",
+      "rain"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/2600.svg"
+  },
+  {
+    "id": 190,
+    "position": "ALL",
+    "section": "life",
+    "category": "Погода",
+    "type": "word",
+    "turkish": "rüzgar",
+    "transliteration": "ryuz-gar",
+    "ru": "ветер",
+    "kz": "жел",
+    "tags": [
+      "weather",
+      "wind"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/2600.svg"
+  },
+  {
+    "id": 191,
+    "position": "ALL",
+    "section": "life",
+    "category": "Погода",
+    "type": "word",
+    "turkish": "kar",
+    "transliteration": "kar",
+    "ru": "снег",
+    "kz": "қар",
+    "tags": [
+      "weather",
+      "snow"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/2600.svg"
+  },
+  {
+    "id": 192,
+    "position": "ALL",
+    "section": "life",
+    "category": "Погода",
+    "type": "word",
+    "turkish": "güneş",
+    "transliteration": "gy-nesh",
+    "ru": "солнце",
+    "kz": "күн",
+    "tags": [
+      "weather",
+      "sun"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/2600.svg"
+  },
+  {
+    "id": 193,
+    "position": "ALL",
+    "section": "life",
+    "category": "Погода",
+    "type": "phrase",
+    "turkish": "Bugün çok sıcak.",
+    "transliteration": "bu-gyn chok sy-jak",
+    "ru": "Сегодня очень жарко.",
+    "kz": "Бүгін өте ыстық.",
+    "tags": [
+      "weather"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/2600.svg"
+  },
+  {
+    "id": 194,
+    "position": "ALL",
+    "section": "life",
+    "category": "Погода",
+    "type": "phrase",
+    "turkish": "Yağmur yağıyor.",
+    "transliteration": "ya-mur ya-y-yor",
+    "ru": "Идёт дождь.",
+    "kz": "Жаңбыр жауып тұр.",
+    "tags": [
+      "weather"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/2600.svg"
+  },
+  {
+    "id": 195,
+    "position": "Reception",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Hoş geldiniz!",
+    "transliteration": "hosh gel-di-niz",
+    "ru": "Добро пожаловать!",
+    "kz": "Қош келдіңіз!",
+    "tags": [
+      "service",
+      "greeting"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 196,
+    "position": "Reception",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Size nasıl yardımcı olabilirim?",
+    "transliteration": "si-ze na-syl yar-dym-jy o-la-bi-li-rim",
+    "ru": "Чем могу помочь?",
+    "kz": "Қалай көмектесе аламын?",
+    "tags": [
+      "service",
+      "help"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 197,
+    "position": "Reception",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Bir dakika lütfen.",
+    "transliteration": "bir da-ki-ka lyut-fen",
+    "ru": "Одну минуту, пожалуйста.",
+    "kz": "Бір минут, өтінемін.",
+    "tags": [
+      "service",
+      "wait"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 198,
+    "position": "Reception",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Lütfen beni takip edin.",
+    "transliteration": "lyut-fen be-ni ta-kip e-din",
+    "ru": "Пожалуйста, следуйте за мной.",
+    "kz": "Өтінемін, менімен жүріңіз.",
+    "tags": [
+      "service",
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 199,
+    "position": "Reception",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Üzgünüm.",
+    "transliteration": "yz-gy-num",
+    "ru": "Извините / мне жаль.",
+    "kz": "Кешіріңіз.",
+    "tags": [
+      "service",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 200,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Hoş geldiniz!",
+    "transliteration": "hosh gel-di-niz",
+    "ru": "Добро пожаловать!",
+    "kz": "Қош келдіңіз!",
+    "tags": [
+      "service",
+      "greeting"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 201,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Size nasıl yardımcı olabilirim?",
+    "transliteration": "si-ze na-syl yar-dym-jy o-la-bi-li-rim",
+    "ru": "Чем могу помочь?",
+    "kz": "Қалай көмектесе аламын?",
+    "tags": [
+      "service",
+      "help"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 202,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Bir dakika lütfen.",
+    "transliteration": "bir da-ki-ka lyut-fen",
+    "ru": "Одну минуту, пожалуйста.",
+    "kz": "Бір минут, өтінемін.",
+    "tags": [
+      "service",
+      "wait"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 203,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Lütfen beni takip edin.",
+    "transliteration": "lyut-fen be-ni ta-kip e-din",
+    "ru": "Пожалуйста, следуйте за мной.",
+    "kz": "Өтінемін, менімен жүріңіз.",
+    "tags": [
+      "service",
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 204,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Üzgünüm.",
+    "transliteration": "yz-gy-num",
+    "ru": "Извините / мне жаль.",
+    "kz": "Кешіріңіз.",
+    "tags": [
+      "service",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 205,
+    "position": "Официант",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Hoş geldiniz!",
+    "transliteration": "hosh gel-di-niz",
+    "ru": "Добро пожаловать!",
+    "kz": "Қош келдіңіз!",
+    "tags": [
+      "service",
+      "greeting"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 206,
+    "position": "Официант",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Size nasıl yardımcı olabilirim?",
+    "transliteration": "si-ze na-syl yar-dym-jy o-la-bi-li-rim",
+    "ru": "Чем могу помочь?",
+    "kz": "Қалай көмектесе аламын?",
+    "tags": [
+      "service",
+      "help"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 207,
+    "position": "Официант",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Bir dakika lütfen.",
+    "transliteration": "bir da-ki-ka lyut-fen",
+    "ru": "Одну минуту, пожалуйста.",
+    "kz": "Бір минут, өтінемін.",
+    "tags": [
+      "service",
+      "wait"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 208,
+    "position": "Официант",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Lütfen beni takip edin.",
+    "transliteration": "lyut-fen be-ni ta-kip e-din",
+    "ru": "Пожалуйста, следуйте за мной.",
+    "kz": "Өтінемін, менімен жүріңіз.",
+    "tags": [
+      "service",
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 209,
+    "position": "Официант",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Üzgünüm.",
+    "transliteration": "yz-gy-num",
+    "ru": "Извините / мне жаль.",
+    "kz": "Кешіріңіз.",
+    "tags": [
+      "service",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 210,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Hoş geldiniz!",
+    "transliteration": "hosh gel-di-niz",
+    "ru": "Добро пожаловать!",
+    "kz": "Қош келдіңіз!",
+    "tags": [
+      "service",
+      "greeting"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 211,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Size nasıl yardımcı olabilirim?",
+    "transliteration": "si-ze na-syl yar-dym-jy o-la-bi-li-rim",
+    "ru": "Чем могу помочь?",
+    "kz": "Қалай көмектесе аламын?",
+    "tags": [
+      "service",
+      "help"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 212,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Bir dakika lütfen.",
+    "transliteration": "bir da-ki-ka lyut-fen",
+    "ru": "Одну минуту, пожалуйста.",
+    "kz": "Бір минут, өтінемін.",
+    "tags": [
+      "service",
+      "wait"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 213,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Lütfen beni takip edin.",
+    "transliteration": "lyut-fen be-ni ta-kip e-din",
+    "ru": "Пожалуйста, следуйте за мной.",
+    "kz": "Өтінемін, менімен жүріңіз.",
+    "tags": [
+      "service",
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 214,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Üzgünüm.",
+    "transliteration": "yz-gy-num",
+    "ru": "Извините / мне жаль.",
+    "kz": "Кешіріңіз.",
+    "tags": [
+      "service",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 215,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Hoş geldiniz!",
+    "transliteration": "hosh gel-di-niz",
+    "ru": "Добро пожаловать!",
+    "kz": "Қош келдіңіз!",
+    "tags": [
+      "service",
+      "greeting"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 216,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Size nasıl yardımcı olabilirim?",
+    "transliteration": "si-ze na-syl yar-dym-jy o-la-bi-li-rim",
+    "ru": "Чем могу помочь?",
+    "kz": "Қалай көмектесе аламын?",
+    "tags": [
+      "service",
+      "help"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 217,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Bir dakika lütfen.",
+    "transliteration": "bir da-ki-ka lyut-fen",
+    "ru": "Одну минуту, пожалуйста.",
+    "kz": "Бір минут, өтінемін.",
+    "tags": [
+      "service",
+      "wait"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 218,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Lütfen beni takip edin.",
+    "transliteration": "lyut-fen be-ni ta-kip e-din",
+    "ru": "Пожалуйста, следуйте за мной.",
+    "kz": "Өтінемін, менімен жүріңіз.",
+    "tags": [
+      "service",
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 219,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Üzgünüm.",
+    "transliteration": "yz-gy-num",
+    "ru": "Извините / мне жаль.",
+    "kz": "Кешіріңіз.",
+    "tags": [
+      "service",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 220,
+    "position": "Уборщик",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Hoş geldiniz!",
+    "transliteration": "hosh gel-di-niz",
+    "ru": "Добро пожаловать!",
+    "kz": "Қош келдіңіз!",
+    "tags": [
+      "service",
+      "greeting"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 221,
+    "position": "Уборщик",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Size nasıl yardımcı olabilirim?",
+    "transliteration": "si-ze na-syl yar-dym-jy o-la-bi-li-rim",
+    "ru": "Чем могу помочь?",
+    "kz": "Қалай көмектесе аламын?",
+    "tags": [
+      "service",
+      "help"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 222,
+    "position": "Уборщик",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Bir dakika lütfen.",
+    "transliteration": "bir da-ki-ka lyut-fen",
+    "ru": "Одну минуту, пожалуйста.",
+    "kz": "Бір минут, өтінемін.",
+    "tags": [
+      "service",
+      "wait"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 223,
+    "position": "Уборщик",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Lütfen beni takip edin.",
+    "transliteration": "lyut-fen be-ni ta-kip e-din",
+    "ru": "Пожалуйста, следуйте за мной.",
+    "kz": "Өтінемін, менімен жүріңіз.",
+    "tags": [
+      "service",
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 224,
+    "position": "Уборщик",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Üzgünüm.",
+    "transliteration": "yz-gy-num",
+    "ru": "Извините / мне жаль.",
+    "kz": "Кешіріңіз.",
+    "tags": [
+      "service",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 225,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Hoş geldiniz!",
+    "transliteration": "hosh gel-di-niz",
+    "ru": "Добро пожаловать!",
+    "kz": "Қош келдіңіз!",
+    "tags": [
+      "service",
+      "greeting"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 226,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Size nasıl yardımcı olabilirim?",
+    "transliteration": "si-ze na-syl yar-dym-jy o-la-bi-li-rim",
+    "ru": "Чем могу помочь?",
+    "kz": "Қалай көмектесе аламын?",
+    "tags": [
+      "service",
+      "help"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 227,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Bir dakika lütfen.",
+    "transliteration": "bir da-ki-ka lyut-fen",
+    "ru": "Одну минуту, пожалуйста.",
+    "kz": "Бір минут, өтінемін.",
+    "tags": [
+      "service",
+      "wait"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 228,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Lütfen beni takip edin.",
+    "transliteration": "lyut-fen be-ni ta-kip e-din",
+    "ru": "Пожалуйста, следуйте за мной.",
+    "kz": "Өтінемін, менімен жүріңіз.",
+    "tags": [
+      "service",
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 229,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Üzgünüm.",
+    "transliteration": "yz-gy-num",
+    "ru": "Извините / мне жаль.",
+    "kz": "Кешіріңіз.",
+    "tags": [
+      "service",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 230,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Hoş geldiniz!",
+    "transliteration": "hosh gel-di-niz",
+    "ru": "Добро пожаловать!",
+    "kz": "Қош келдіңіз!",
+    "tags": [
+      "service",
+      "greeting"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 231,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Size nasıl yardımcı olabilirim?",
+    "transliteration": "si-ze na-syl yar-dym-jy o-la-bi-li-rim",
+    "ru": "Чем могу помочь?",
+    "kz": "Қалай көмектесе аламын?",
+    "tags": [
+      "service",
+      "help"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 232,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Bir dakika lütfen.",
+    "transliteration": "bir da-ki-ka lyut-fen",
+    "ru": "Одну минуту, пожалуйста.",
+    "kz": "Бір минут, өтінемін.",
+    "tags": [
+      "service",
+      "wait"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 233,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Lütfen beni takip edin.",
+    "transliteration": "lyut-fen be-ni ta-kip e-din",
+    "ru": "Пожалуйста, следуйте за мной.",
+    "kz": "Өтінемін, менімен жүріңіз.",
+    "tags": [
+      "service",
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 234,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Общие фразы сервиса",
+    "type": "phrase",
+    "turkish": "Üzgünüm.",
+    "transliteration": "yz-gy-num",
+    "ru": "Извините / мне жаль.",
+    "kz": "Кешіріңіз.",
+    "tags": [
+      "service",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 235,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Rezervasyonunuz var mı?",
+    "transliteration": "re-zer-vas-yo-nu-nuz var my",
+    "ru": "У вас есть бронь?",
+    "kz": "Сізде бронь бар ма?",
+    "tags": [
+      "reception",
+      "booking"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 236,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Pasaportunuzu alabilir miyim?",
+    "transliteration": "pa-sa-por-tu-nu-zu a-la-bi-lir mi-yim",
+    "ru": "Можно ваш паспорт?",
+    "kz": "Паспортыңызды ала аламын ба?",
+    "tags": [
+      "reception",
+      "passport"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 237,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Giriş saati 14:00.",
+    "transliteration": "gi-rish sa-a-ti on-dort",
+    "ru": "Заезд в 14:00.",
+    "kz": "Кіру уақыты 14:00.",
+    "tags": [
+      "reception",
+      "time"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 238,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Çıkış saati 12:00.",
+    "transliteration": "chy-kysh sa-a-ti on-i-ki",
+    "ru": "Выезд в 12:00.",
+    "kz": "Шығу уақыты 12:00.",
+    "tags": [
+      "reception",
+      "time"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 239,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Kayıt işlemini yapıyorum.",
+    "transliteration": "ka-yyt ish-le-mi-ni ya-py-yo-rum",
+    "ru": "Оформляю регистрацию.",
+    "kz": "Тіркеуді жасап жатырмын.",
+    "tags": [
+      "reception"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 240,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Lütfen formu doldurun.",
+    "transliteration": "lyut-fen for-mu dol-du-run",
+    "ru": "Пожалуйста, заполните форму.",
+    "kz": "Форманы толтырыңыз, өтінемін.",
+    "tags": [
+      "reception",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 241,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "İmzanız gerekiyor.",
+    "transliteration": "im-za-nyz ge-re-ki-yor",
+    "ru": "Нужна ваша подпись.",
+    "kz": "Қолыңыз керек.",
+    "tags": [
+      "reception",
+      "signature"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 242,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Odanız hazır.",
+    "transliteration": "o-da-nyz ha-zyr",
+    "ru": "Ваш номер готов.",
+    "kz": "Бөлмеңіз дайын.",
+    "tags": [
+      "reception",
+      "room"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 243,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Odanız henüz hazır değil.",
+    "transliteration": "o-da-nyz he-nyz ha-zyr de-il",
+    "ru": "Номер ещё не готов.",
+    "kz": "Бөлме әлі дайын емес.",
+    "tags": [
+      "reception",
+      "room"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 244,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Bagajınızı bırakabilirsiniz.",
+    "transliteration": "ba-ga-jy-ny-zy by-ra-ka-bi-lir-si-niz",
+    "ru": "Вы можете оставить багаж.",
+    "kz": "Жүгіңізді қалдыра аласыз.",
+    "tags": [
+      "reception",
+      "luggage"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 245,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Erken giriş mümkün değil.",
+    "transliteration": "er-ken gi-rish mym-kyn de-il",
+    "ru": "Ранний заезд невозможен.",
+    "kz": "Ерте кіру мүмкін емес.",
+    "tags": [
+      "reception"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 246,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Geç çıkış mümkün.",
+    "transliteration": "gech chy-kysh mym-kyn",
+    "ru": "Поздний выезд возможен.",
+    "kz": "Кеш шығу мүмкін.",
+    "tags": [
+      "reception"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 247,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Depozito gerekiyor.",
+    "transliteration": "de-po-zi-to ge-re-ki-yor",
+    "ru": "Нужен депозит.",
+    "kz": "Депозит керек.",
+    "tags": [
+      "reception",
+      "payment"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 248,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Ödeme nasıl yapmak istersiniz?",
+    "transliteration": "o-de-me na-syl yap-mak is-ter-si-niz",
+    "ru": "Как вы хотите оплатить?",
+    "kz": "Қалай төлегіңіз келеді?",
+    "tags": [
+      "reception",
+      "payment"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 249,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Kredi kartı mı nakit mi?",
+    "transliteration": "kre-di kar-ty my na-kit mi",
+    "ru": "Картой или наличными?",
+    "kz": "Картамен бе, қолма-қол ма?",
+    "tags": [
+      "reception",
+      "payment"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 250,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Faturanızı hazırlıyorum.",
+    "transliteration": "fa-tu-ra-ny-zy ha-zyr-ly-yo-rum",
+    "ru": "Готовлю ваш счёт.",
+    "kz": "Шотыңызды дайындап жатырмын.",
+    "tags": [
+      "reception",
+      "bill"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 251,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Rezervasyon numaranız nedir?",
+    "transliteration": "re-zer-vas-yon nu-ma-ra-nyz ne-dir",
+    "ru": "Какой номер брони?",
+    "kz": "Бронь нөміріңіз қандай?",
+    "tags": [
+      "reception",
+      "booking"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 252,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Kaç gece kalacaksınız?",
+    "transliteration": "kach ge-je ka-la-jak-sy-nyz",
+    "ru": "На сколько ночей останетесь?",
+    "kz": "Неше түн қаласыз?",
+    "tags": [
+      "reception",
+      "duration"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 253,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: заезд/выезд",
+    "type": "phrase",
+    "turkish": "Kaç kişi?",
+    "transliteration": "kach ki-shi",
+    "ru": "Сколько человек?",
+    "kz": "Неше адам?",
+    "tags": [
+      "reception",
+      "people"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3E8.svg"
+  },
+  {
+    "id": 254,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "word",
+    "turkish": "anahtar kart",
+    "transliteration": "a-nah-tar kart",
+    "ru": "карта-ключ",
+    "kz": "карта-кілт",
+    "tags": [
+      "reception",
+      "key"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 255,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "word",
+    "turkish": "oda",
+    "transliteration": "o-da",
+    "ru": "номер/комната",
+    "kz": "бөлме",
+    "tags": [
+      "reception",
+      "room"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 256,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "word",
+    "turkish": "kat",
+    "transliteration": "kat",
+    "ru": "этаж",
+    "kz": "қабат",
+    "tags": [
+      "reception",
+      "floor"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 257,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "word",
+    "turkish": "asansör",
+    "transliteration": "a-san-sor",
+    "ru": "лифт",
+    "kz": "лифт",
+    "tags": [
+      "reception",
+      "elevator"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 258,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "word",
+    "turkish": "şifre",
+    "transliteration": "shif-re",
+    "ru": "пароль",
+    "kz": "құпиясөз",
+    "tags": [
+      "reception",
+      "password"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 259,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "word",
+    "turkish": "Wi-Fi",
+    "transliteration": "wi-fi",
+    "ru": "вайфай",
+    "kz": "Wi-Fi",
+    "tags": [
+      "reception",
+      "wifi"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 260,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "phrase",
+    "turkish": "Kartınız bu, lütfen.",
+    "transliteration": "kar-ty-nyz bu lyut-fen",
+    "ru": "Вот ваша карта-ключ.",
+    "kz": "Міне сіздің карта-кілт.",
+    "tags": [
+      "reception",
+      "key"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 261,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "phrase",
+    "turkish": "Kart çalışmıyor.",
+    "transliteration": "kart cha-lysh-my-yor",
+    "ru": "Карта не работает.",
+    "kz": "Карта жұмыс істемейді.",
+    "tags": [
+      "reception",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 262,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "phrase",
+    "turkish": "Kartınızı yenileyeyim.",
+    "transliteration": "kar-ty-ny-zy ye-ni-le-ye-yim",
+    "ru": "Обновлю карту.",
+    "kz": "Картаңызды жаңартып беремін.",
+    "tags": [
+      "reception",
+      "key"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 263,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "phrase",
+    "turkish": "Wi-Fi şifresi burada.",
+    "transliteration": "wi-fi shif-re-si bu-ra-da",
+    "ru": "Пароль Wi-Fi здесь.",
+    "kz": "Wi-Fi құпиясөзі осында.",
+    "tags": [
+      "reception",
+      "wifi"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 264,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "phrase",
+    "turkish": "Asansör sağda.",
+    "transliteration": "a-san-sor sa-da",
+    "ru": "Лифт справа.",
+    "kz": "Лифт оң жақта.",
+    "tags": [
+      "reception",
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 265,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "phrase",
+    "turkish": "Odanız üçüncü katta.",
+    "transliteration": "o-da-nyz y-chyn-jy kat-ta",
+    "ru": "Ваш номер на 3 этаже.",
+    "kz": "Бөлмеңіз 3-қабатта.",
+    "tags": [
+      "reception",
+      "room"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 266,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "phrase",
+    "turkish": "Bu bileklik sizin.",
+    "transliteration": "bu bi-lek-lik si-zin",
+    "ru": "Это ваш браслет.",
+    "kz": "Бұл сіздің білезік.",
+    "tags": [
+      "reception",
+      "bracelet"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 267,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "phrase",
+    "turkish": "Bileklik olmadan giriş yok.",
+    "transliteration": "bi-lek-lik ol-ma-dan gi-rish yok",
+    "ru": "Без браслета входа нет.",
+    "kz": "Білезіксіз кіруге болмайды.",
+    "tags": [
+      "reception",
+      "access"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 268,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "phrase",
+    "turkish": "Kapı kilitli.",
+    "transliteration": "ka-py ki-lit-li",
+    "ru": "Дверь заперта.",
+    "kz": "Есік құлыптаулы.",
+    "tags": [
+      "reception",
+      "door"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 269,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "phrase",
+    "turkish": "Anahtar kayboldu mu?",
+    "transliteration": "a-nah-tar kay-bol-du mu",
+    "ru": "Ключ потеряли?",
+    "kz": "Кілт жоғалды ма?",
+    "tags": [
+      "reception",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 270,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: ключи и доступ",
+    "type": "phrase",
+    "turkish": "Yeni kart verebilirim.",
+    "transliteration": "ye-ni kart ve-re-bi-li-rim",
+    "ru": "Могу выдать новую карту.",
+    "kz": "Жаңа карта бере аламын.",
+    "tags": [
+      "reception",
+      "key"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F511.svg"
+  },
+  {
+    "id": 271,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: направления и сервис",
+    "type": "phrase",
+    "turkish": "Kahvaltı saatleri 07:00–10:00.",
+    "transliteration": "kah-val-ty sa-at-le-ri ye-di on",
+    "ru": "Завтрак 07:00–10:00.",
+    "kz": "Таңғы ас 07:00–10:00.",
+    "tags": [
+      "reception",
+      "breakfast"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 272,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: направления и сервис",
+    "type": "phrase",
+    "turkish": "Restoran bu tarafta.",
+    "transliteration": "res-to-ran bu ta-raf-ta",
+    "ru": "Ресторан в этой стороне.",
+    "kz": "Мейрамхана осы жақта.",
+    "tags": [
+      "reception",
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 273,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: направления и сервис",
+    "type": "phrase",
+    "turkish": "Havuz aşağıda.",
+    "transliteration": "ha-vuz a-sha-y-da",
+    "ru": "Бассейн внизу.",
+    "kz": "Бассейн төменде.",
+    "tags": [
+      "reception",
+      "direction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 274,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: направления и сервис",
+    "type": "phrase",
+    "turkish": "Plaj servisi var.",
+    "transliteration": "plaj ser-vi-si var",
+    "ru": "Есть трансфер на пляж.",
+    "kz": "Жағажайға сервис бар.",
+    "tags": [
+      "reception",
+      "beach"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 275,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: направления и сервис",
+    "type": "phrase",
+    "turkish": "Spa randevusu alabiliriz.",
+    "transliteration": "spa ran-de-vu-su a-la-bi-li-riz",
+    "ru": "Можем записать в SPA.",
+    "kz": "SPA-ға жазып береміз.",
+    "tags": [
+      "reception",
+      "spa"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 276,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: направления и сервис",
+    "type": "phrase",
+    "turkish": "Taksi çağırayım mı?",
+    "transliteration": "tak-si cha-y-ra-yym my",
+    "ru": "Вызвать такси?",
+    "kz": "Такси шақырайын ба?",
+    "tags": [
+      "reception",
+      "taxi"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 277,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: направления и сервис",
+    "type": "phrase",
+    "turkish": "Haritayı göstereyim.",
+    "transliteration": "ha-ri-ta-yy gos-te-re-yim",
+    "ru": "Покажу на карте.",
+    "kz": "Картадан көрсетейін.",
+    "tags": [
+      "reception",
+      "map"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 278,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: направления и сервис",
+    "type": "phrase",
+    "turkish": "Teknik servis geliyor.",
+    "transliteration": "tek-nik ser-vis ge-li-yor",
+    "ru": "Техслужба идёт.",
+    "kz": "Техқызмет келеді.",
+    "tags": [
+      "reception",
+      "service"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 279,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: направления и сервис",
+    "type": "phrase",
+    "turkish": "Doktor çağırabiliriz.",
+    "transliteration": "dok-tor cha-y-ra-bi-li-riz",
+    "ru": "Можем вызвать врача.",
+    "kz": "Дәрігер шақыра аламыз.",
+    "tags": [
+      "reception",
+      "doctor"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F5FA.svg"
+  },
+  {
+    "id": 280,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Klima çalışmıyor.",
+    "transliteration": "kli-ma cha-lysh-my-yor",
+    "ru": "Кондиционер не работает.",
+    "kz": "Кондиционер жұмыс істемейді.",
+    "tags": [
+      "reception",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 281,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Sıcak su yok.",
+    "transliteration": "sy-jak su yok",
+    "ru": "Нет горячей воды.",
+    "kz": "Ыстық су жоқ.",
+    "tags": [
+      "reception",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 282,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Oda çok soğuk/sıcak.",
+    "transliteration": "o-da chok so-uk sy-jak",
+    "ru": "В номере слишком холодно/жарко.",
+    "kz": "Бөлме тым суық/ыстық.",
+    "tags": [
+      "reception",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 283,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Oda değişikliği istiyorum.",
+    "transliteration": "o-da de-i-shik-li-i is-ti-yo-rum",
+    "ru": "Я хочу поменять номер.",
+    "kz": "Бөлмені ауыстырғым келеді.",
+    "tags": [
+      "reception",
+      "room-change"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 284,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Temizlik istiyorum.",
+    "transliteration": "te-miz-lik is-ti-yo-rum",
+    "ru": "Мне нужна уборка.",
+    "kz": "Маған уборка керек.",
+    "tags": [
+      "reception",
+      "cleaning"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 285,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Yeni havlu istiyorum.",
+    "transliteration": "ye-ni hav-lu is-ti-yo-rum",
+    "ru": "Мне нужны новые полотенца.",
+    "kz": "Маған жаңа сүлгі керек.",
+    "tags": [
+      "reception",
+      "towels"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 286,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Gürültü var.",
+    "transliteration": "gy-ryl-ty var",
+    "ru": "Шумно.",
+    "kz": "Шу бар.",
+    "tags": [
+      "reception",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 287,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Wi-Fi çalışmıyor.",
+    "transliteration": "wi-fi cha-lysh-my-yor",
+    "ru": "Wi-Fi не работает.",
+    "kz": "Wi-Fi жұмыс істемейді.",
+    "tags": [
+      "reception",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 288,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Minibar boş.",
+    "transliteration": "mi-ni-bar bosh",
+    "ru": "Мини-бар пустой.",
+    "kz": "Мини-бар бос.",
+    "tags": [
+      "reception",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 289,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Kasa çalışmıyor.",
+    "transliteration": "ka-sa cha-lysh-my-yor",
+    "ru": "Сейф не работает.",
+    "kz": "Сейф жұмыс істемейді.",
+    "tags": [
+      "reception",
+      "problem"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 290,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Hemen çözüyoruz.",
+    "transliteration": "he-men cho-zy-yo-ruz",
+    "ru": "Сейчас решим.",
+    "kz": "Қазір шешеміз.",
+    "tags": [
+      "reception",
+      "solution"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 291,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Odanıza birini gönderiyorum.",
+    "transliteration": "o-da-ny-za bi-ri-ni gon-de-ri-yo-rum",
+    "ru": "Отправляю в ваш номер сотрудника.",
+    "kz": "Бөлмеңізге қызметкер жіберемін.",
+    "tags": [
+      "reception"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 292,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Lütfen biraz bekleyin.",
+    "transliteration": "lyut-fen bi-raz bek-le-yin",
+    "ru": "Немного подождите, пожалуйста.",
+    "kz": "Аздап күтіңіз, өтінемін.",
+    "tags": [
+      "reception",
+      "wait"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 293,
+    "position": "Reception",
+    "section": "work",
+    "category": "Ресепшен: проблемы",
+    "type": "phrase",
+    "turkish": "Sorunu kayda aldım.",
+    "transliteration": "so-ru-nu kay-da al-dym",
+    "ru": "Я зарегистрировал проблему.",
+    "kz": "Мәселені тіркедім.",
+    "tags": [
+      "reception"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 294,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: общение",
+    "type": "phrase",
+    "turkish": "Tatiliniz nasıl gidiyor?",
+    "transliteration": "ta-ti-li-niz na-syl gi-di-yor",
+    "ru": "Как проходит ваш отдых?",
+    "kz": "Демалысыңыз қалай өтіп жатыр?",
+    "tags": [
+      "gr",
+      "conversation"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4AC.svg"
+  },
+  {
+    "id": 295,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: общение",
+    "type": "phrase",
+    "turkish": "Memnun musunuz?",
+    "transliteration": "mem-nun mu-su-nuz",
+    "ru": "Вы довольны?",
+    "kz": "Риза болдыңыз ба?",
+    "tags": [
+      "gr",
+      "satisfaction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4AC.svg"
+  },
+  {
+    "id": 296,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: общение",
+    "type": "phrase",
+    "turkish": "Her şey yolunda mı?",
+    "transliteration": "her shey yol-un-da my",
+    "ru": "Всё в порядке?",
+    "kz": "Бәрі дұрыс па?",
+    "tags": [
+      "gr",
+      "check"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4AC.svg"
+  },
+  {
+    "id": 297,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: общение",
+    "type": "phrase",
+    "turkish": "Bir şeye ihtiyacınız var mı?",
+    "transliteration": "bir she-ye ih-ti-ya-jy-nyz var my",
+    "ru": "Вам что-нибудь нужно?",
+    "kz": "Сізге бірдеңе керек пе?",
+    "tags": [
+      "gr",
+      "need"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4AC.svg"
+  },
+  {
+    "id": 298,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: общение",
+    "type": "phrase",
+    "turkish": "Sizi dinliyorum.",
+    "transliteration": "si-zi din-li-yo-rum",
+    "ru": "Я вас слушаю.",
+    "kz": "Сізді тыңдап тұрмын.",
+    "tags": [
+      "gr",
+      "listening"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4AC.svg"
+  },
+  {
+    "id": 299,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: общение",
+    "type": "phrase",
+    "turkish": "Şimdi yardımcı olacağım.",
+    "transliteration": "shim-di yar-dym-jy o-la-ja-ym",
+    "ru": "Сейчас помогу.",
+    "kz": "Қазір көмектесемін.",
+    "tags": [
+      "gr",
+      "help"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4AC.svg"
+  },
+  {
+    "id": 300,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: общение",
+    "type": "phrase",
+    "turkish": "İsterseniz alternatif sunabilirim.",
+    "transliteration": "is-ter-se-niz al-ter-na-tif su-na-bi-li-rim",
+    "ru": "Могу предложить альтернативу.",
+    "kz": "Қаласаңыз балама ұсынамын.",
+    "tags": [
+      "gr",
+      "alternative"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4AC.svg"
+  },
+  {
+    "id": 301,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: общение",
+    "type": "phrase",
+    "turkish": "İsteğinizi ilettim.",
+    "transliteration": "is-te-i-ni-zi i-let-tim",
+    "ru": "Я передал вашу просьбу.",
+    "kz": "Өтінішіңізді жеткіздім.",
+    "tags": [
+      "gr"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4AC.svg"
+  },
+  {
+    "id": 302,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: общение",
+    "type": "phrase",
+    "turkish": "Bugün bir etkinlik var.",
+    "transliteration": "bu-gyn bir et-kin-lik var",
+    "ru": "Сегодня есть мероприятие.",
+    "kz": "Бүгін іс-шара бар.",
+    "tags": [
+      "gr",
+      "event"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4AC.svg"
+  },
+  {
+    "id": 303,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: общение",
+    "type": "phrase",
+    "turkish": "Akşam şovu kaçırmayın.",
+    "transliteration": "ak-sham sho-vu ka-chyr-ma-yyn",
+    "ru": "Не пропустите вечернее шоу.",
+    "kz": "Кешкі шоуды жіберіп алмаңыз.",
+    "tags": [
+      "gr",
+      "show"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4AC.svg"
+  },
+  {
+    "id": 304,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: общение",
+    "type": "phrase",
+    "turkish": "Çocuk kulübü burada.",
+    "transliteration": "cho-juk ku-ly-by bu-ra-da",
+    "ru": "Детский клуб здесь.",
+    "kz": "Балалар клубы осында.",
+    "tags": [
+      "gr",
+      "kids-club"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4AC.svg"
+  },
+  {
+    "id": 305,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: общение",
+    "type": "phrase",
+    "turkish": "Geri bildiriminiz önemli.",
+    "transliteration": "ge-ri bil-di-ri-mi-niz o-nem-li",
+    "ru": "Ваш отзыв важен.",
+    "kz": "Пікіріңіз маңызды.",
+    "tags": [
+      "gr",
+      "feedback"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4AC.svg"
+  },
+  {
+    "id": 306,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: жалобы",
+    "type": "phrase",
+    "turkish": "Şikayetinizi anlayabiliyorum.",
+    "transliteration": "shi-ka-ye-ti-ni-zi an-la-ya-bi-li-yo-rum",
+    "ru": "Понимаю вашу жалобу.",
+    "kz": "Шағымыңызды түсінемін.",
+    "tags": [
+      "gr",
+      "complaint"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F624.svg"
+  },
+  {
+    "id": 307,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: жалобы",
+    "type": "phrase",
+    "turkish": "Üzgünüm, hemen ilgileniyorum.",
+    "transliteration": "yz-gy-num he-men il-gi-le-ni-yo-rum",
+    "ru": "Извините, сейчас займусь.",
+    "kz": "Кешіріңіз, қазір қараймын.",
+    "tags": [
+      "gr",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F624.svg"
+  },
+  {
+    "id": 308,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: жалобы",
+    "type": "phrase",
+    "turkish": "Şikayetinizi kayda alıyorum.",
+    "transliteration": "shi-ka-ye-ti-ni-zi kay-da a-ly-yo-rum",
+    "ru": "Записываю жалобу.",
+    "kz": "Шағымыңызды тіркеп жатырмын.",
+    "tags": [
+      "gr",
+      "complaint"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F624.svg"
+  },
+  {
+    "id": 309,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: жалобы",
+    "type": "phrase",
+    "turkish": "Hangi oda numarası?",
+    "transliteration": "han-gi o-da nu-ma-ra-sy",
+    "ru": "Какой номер комнаты?",
+    "kz": "Бөлме нөмірі қандай?",
+    "tags": [
+      "gr",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F624.svg"
+  },
+  {
+    "id": 310,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: жалобы",
+    "type": "phrase",
+    "turkish": "Ne zaman oldu?",
+    "transliteration": "ne za-man ol-du",
+    "ru": "Когда это было?",
+    "kz": "Қашан болды?",
+    "tags": [
+      "gr",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F624.svg"
+  },
+  {
+    "id": 311,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: жалобы",
+    "type": "phrase",
+    "turkish": "Size geri dönüş yapacağım.",
+    "transliteration": "si-ze ge-ri do-nysh ya-pa-ja-ym",
+    "ru": "Я вернусь с ответом.",
+    "kz": "Сізге жауаппен ораламын.",
+    "tags": [
+      "gr",
+      "callback"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F624.svg"
+  },
+  {
+    "id": 312,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: жалобы",
+    "type": "phrase",
+    "turkish": "Odanızı değiştirebiliriz.",
+    "transliteration": "o-da-ny-zy de-ish-ti-re-bi-li-riz",
+    "ru": "Мы можем поменять номер.",
+    "kz": "Бөлмеңізді ауыстыра аламыз.",
+    "tags": [
+      "gr",
+      "solution"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F624.svg"
+  },
+  {
+    "id": 313,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: жалобы",
+    "type": "phrase",
+    "turkish": "Telafi sunabiliriz.",
+    "transliteration": "te-la-fi su-na-bi-li-riz",
+    "ru": "Можем предложить компенсацию.",
+    "kz": "Өтемақы ұсына аламыз.",
+    "tags": [
+      "gr",
+      "compensation"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F624.svg"
+  },
+  {
+    "id": 314,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: жалобы",
+    "type": "phrase",
+    "turkish": "Bu bizim hatamız.",
+    "transliteration": "bu bi-zim ha-ta-myz",
+    "ru": "Это наша ошибка.",
+    "kz": "Бұл біздің қателігіміз.",
+    "tags": [
+      "gr",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F624.svg"
+  },
+  {
+    "id": 315,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: жалобы",
+    "type": "phrase",
+    "turkish": "Gürültü için özür dileriz.",
+    "transliteration": "gy-ryl-ty i-chin o-zyr di-le-riz",
+    "ru": "Извините за шум.",
+    "kz": "Шу үшін кешірім сұраймыз.",
+    "tags": [
+      "gr",
+      "apology"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F624.svg"
+  },
+  {
+    "id": 316,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: жалобы",
+    "type": "phrase",
+    "turkish": "Temizlik ekibi gönderiyorum.",
+    "transliteration": "te-miz-lik e-ki-bi gon-de-ri-yo-rum",
+    "ru": "Отправляю уборку.",
+    "kz": "Тазалық тобын жіберемін.",
+    "tags": [
+      "gr",
+      "cleaning"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F624.svg"
+  },
+  {
+    "id": 317,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: сервис",
+    "type": "word",
+    "turkish": "misafir",
+    "transliteration": "mi-sa-fir",
+    "ru": "гость",
+    "kz": "қонақ",
+    "tags": [
+      "gr",
+      "guest"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 318,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: сервис",
+    "type": "word",
+    "turkish": "şikayet",
+    "transliteration": "shi-ka-yet",
+    "ru": "жалоба",
+    "kz": "шағым",
+    "tags": [
+      "gr",
+      "complaint"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 319,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: сервис",
+    "type": "word",
+    "turkish": "istek",
+    "transliteration": "is-tek",
+    "ru": "просьба",
+    "kz": "өтініш",
+    "tags": [
+      "gr",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 320,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: сервис",
+    "type": "word",
+    "turkish": "memnuniyet",
+    "transliteration": "mem-nu-ni-yet",
+    "ru": "удовлетворённость",
+    "kz": "қанағаттану",
+    "tags": [
+      "gr",
+      "satisfaction"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 321,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: сервис",
+    "type": "phrase",
+    "turkish": "Bunu sizin için ayarlayabilirim.",
+    "transliteration": "bu-nu si-zin i-chin a-yar-la-ya-bi-li-rim",
+    "ru": "Я могу это организовать.",
+    "kz": "Сіз үшін ұйымдастыра аламын.",
+    "tags": [
+      "gr",
+      "arrangement"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 322,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: сервис",
+    "type": "phrase",
+    "turkish": "Rezervasyon yapalım mı?",
+    "transliteration": "re-zer-vas-yon ya-pa-lym my",
+    "ru": "Сделаем бронирование?",
+    "kz": "Бронь жасайық па?",
+    "tags": [
+      "gr",
+      "booking"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 323,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: сервис",
+    "type": "phrase",
+    "turkish": "Doğum gününüz kutlu olsun!",
+    "transliteration": "do-um gy-ny-nyz kut-lu ol-sun",
+    "ru": "С днём рождения!",
+    "kz": "Туған күніңіз құтты болсын!",
+    "tags": [
+      "gr",
+      "birthday"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 324,
+    "position": "Guest Relations",
+    "section": "work",
+    "category": "Guest Relations: сервис",
+    "type": "phrase",
+    "turkish": "Balayı misiniz?",
+    "transliteration": "ba-la-yy my-sy-nyz",
+    "ru": "Вы в медовом месяце?",
+    "kz": "Бал айы ма?",
+    "tags": [
+      "gr",
+      "honeymoon"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F64F.svg"
+  },
+  {
+    "id": 325,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "word",
+    "turkish": "menü",
+    "transliteration": "me-ny",
+    "ru": "меню",
+    "kz": "мәзір",
+    "tags": [
+      "waiter",
+      "menu"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 326,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "word",
+    "turkish": "sipariş",
+    "transliteration": "si-pa-rish",
+    "ru": "заказ",
+    "kz": "тапсырыс",
+    "tags": [
+      "waiter",
+      "order"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 327,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "word",
+    "turkish": "içecek",
+    "transliteration": "i-che-jek",
+    "ru": "напиток",
+    "kz": "сусын",
+    "tags": [
+      "waiter",
+      "drink"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 328,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "word",
+    "turkish": "yemek",
+    "transliteration": "ye-mek",
+    "ru": "еда",
+    "kz": "тамақ",
+    "tags": [
+      "waiter",
+      "food"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 329,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "word",
+    "turkish": "tatlı",
+    "transliteration": "tat-ly",
+    "ru": "десерт",
+    "kz": "тәтті",
+    "tags": [
+      "waiter",
+      "dessert"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 330,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "word",
+    "turkish": "çorba",
+    "transliteration": "chor-ba",
+    "ru": "суп",
+    "kz": "сорпа",
+    "tags": [
+      "waiter",
+      "soup"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 331,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "word",
+    "turkish": "salata",
+    "transliteration": "sa-la-ta",
+    "ru": "салат",
+    "kz": "салат",
+    "tags": [
+      "waiter",
+      "salad"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 332,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "word",
+    "turkish": "acılı",
+    "transliteration": "a-jy-ly",
+    "ru": "острое",
+    "kz": "ащы",
+    "tags": [
+      "waiter",
+      "spicy"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 333,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "phrase",
+    "turkish": "Menüyü alabilir miyiz?",
+    "transliteration": "me-ny-y a-la-bi-lir mi-yiz",
+    "ru": "Можно меню?",
+    "kz": "Мәзір алсақ бола ма?",
+    "tags": [
+      "waiter",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 334,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "phrase",
+    "turkish": "Siparişinizi alıyorum.",
+    "transliteration": "si-pa-ri-shi-ni-zi a-ly-yo-rum",
+    "ru": "Принимаю ваш заказ.",
+    "kz": "Тапсырысыңызды аламын.",
+    "tags": [
+      "waiter",
+      "order"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 335,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "phrase",
+    "turkish": "Ne alırsınız?",
+    "transliteration": "ne a-lyr-sy-nyz",
+    "ru": "Что будете заказывать?",
+    "kz": "Не аласыз?",
+    "tags": [
+      "waiter",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 336,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "phrase",
+    "turkish": "Ne içersiniz?",
+    "transliteration": "ne i-cher-si-niz",
+    "ru": "Что будете пить?",
+    "kz": "Не ішесіз?",
+    "tags": [
+      "waiter",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 337,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "phrase",
+    "turkish": "Başka bir isteğiniz var mı?",
+    "transliteration": "bash-ka bir is-te-i-niz var my",
+    "ru": "Что-нибудь ещё?",
+    "kz": "Тағы бірдеңе керек пе?",
+    "tags": [
+      "waiter",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 338,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "phrase",
+    "turkish": "Bu yemek bitti.",
+    "transliteration": "bu ye-mek bit-ti",
+    "ru": "Это блюдо закончилось.",
+    "kz": "Бұл тағам бітіп қалды.",
+    "tags": [
+      "waiter"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 339,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: меню и заказ",
+    "type": "phrase",
+    "turkish": "Az sonra getiriyorum.",
+    "transliteration": "az son-ra ge-ti-ri-yo-rum",
+    "ru": "Сейчас принесу.",
+    "kz": "Қазір әкелемін.",
+    "tags": [
+      "waiter"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4D6.svg"
+  },
+  {
+    "id": 340,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: обслуживание",
+    "type": "word",
+    "turkish": "tabak",
+    "transliteration": "ta-bak",
+    "ru": "тарелка",
+    "kz": "тәрелке",
+    "tags": [
+      "waiter",
+      "plate"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 341,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: обслуживание",
+    "type": "word",
+    "turkish": "bardak",
+    "transliteration": "bar-dak",
+    "ru": "стакан",
+    "kz": "стақан",
+    "tags": [
+      "waiter",
+      "glass"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 342,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: обслуживание",
+    "type": "word",
+    "turkish": "çatal",
+    "transliteration": "cha-tal",
+    "ru": "вилка",
+    "kz": "шанышқы",
+    "tags": [
+      "waiter",
+      "fork"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 343,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: обслуживание",
+    "type": "word",
+    "turkish": "bıçak",
+    "transliteration": "by-chak",
+    "ru": "нож",
+    "kz": "пышақ",
+    "tags": [
+      "waiter",
+      "knife"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 344,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: обслуживание",
+    "type": "word",
+    "turkish": "kaşık",
+    "transliteration": "ka-shyk",
+    "ru": "ложка",
+    "kz": "қасық",
+    "tags": [
+      "waiter",
+      "spoon"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 345,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: обслуживание",
+    "type": "word",
+    "turkish": "peçete",
+    "transliteration": "pe-che-te",
+    "ru": "салфетка",
+    "kz": "салфетка",
+    "tags": [
+      "waiter",
+      "napkin"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 346,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: обслуживание",
+    "type": "phrase",
+    "turkish": "Afiyet olsun!",
+    "transliteration": "a-fi-yet ol-sun",
+    "ru": "Приятного аппетита!",
+    "kz": "Ас болсын!",
+    "tags": [
+      "waiter",
+      "wish"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 347,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: обслуживание",
+    "type": "phrase",
+    "turkish": "Su ister misiniz?",
+    "transliteration": "su is-ter mi-si-niz",
+    "ru": "Хотите воды?",
+    "kz": "Су керек пе?",
+    "tags": [
+      "waiter",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 348,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: обслуживание",
+    "type": "phrase",
+    "turkish": "Ekmek getireyim mi?",
+    "transliteration": "ek-mek ge-ti-re-yim mi",
+    "ru": "Принести хлеб?",
+    "kz": "Нан әкелейін бе?",
+    "tags": [
+      "waiter",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 349,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: обслуживание",
+    "type": "phrase",
+    "turkish": "Peçete ister misiniz?",
+    "transliteration": "pe-che-te is-ter mi-si-niz",
+    "ru": "Нужна салфетка?",
+    "kz": "Салфетка керек пе?",
+    "tags": [
+      "waiter",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 350,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: обслуживание",
+    "type": "phrase",
+    "turkish": "Tabakları alabilir miyim?",
+    "transliteration": "ta-bak-la-ry a-la-bi-lir mi-yim",
+    "ru": "Можно забрать тарелки?",
+    "kz": "Тәрелкелерді алып кетейін бе?",
+    "tags": [
+      "waiter",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37D.svg"
+  },
+  {
+    "id": 351,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: счет и оплата",
+    "type": "word",
+    "turkish": "hesap",
+    "transliteration": "he-sap",
+    "ru": "счёт",
+    "kz": "есеп",
+    "tags": [
+      "waiter",
+      "bill"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4B3.svg"
+  },
+  {
+    "id": 352,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: счет и оплата",
+    "type": "word",
+    "turkish": "bahşiş",
+    "transliteration": "bah-shish",
+    "ru": "чаевые",
+    "kz": "шайпұл",
+    "tags": [
+      "waiter",
+      "tip"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4B3.svg"
+  },
+  {
+    "id": 353,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: счет и оплата",
+    "type": "phrase",
+    "turkish": "Hesap lütfen.",
+    "transliteration": "he-sap lyut-fen",
+    "ru": "Счёт, пожалуйста.",
+    "kz": "Есеп, өтінемін.",
+    "tags": [
+      "waiter",
+      "request"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4B3.svg"
+  },
+  {
+    "id": 354,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: счет и оплата",
+    "type": "phrase",
+    "turkish": "Hesabı getiriyorum.",
+    "transliteration": "he-sa-by ge-ti-ri-yo-rum",
+    "ru": "Несу счёт.",
+    "kz": "Есепті әкелемін.",
+    "tags": [
+      "waiter"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4B3.svg"
+  },
+  {
+    "id": 355,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: счет и оплата",
+    "type": "phrase",
+    "turkish": "Kart mı nakit mi?",
+    "transliteration": "kart my na-kit mi",
+    "ru": "Картой или наличными?",
+    "kz": "Картамен бе, қолма-қол ма?",
+    "tags": [
+      "waiter",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4B3.svg"
+  },
+  {
+    "id": 356,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: счет и оплата",
+    "type": "phrase",
+    "turkish": "Fiş ister misiniz?",
+    "transliteration": "fish is-ter mi-si-niz",
+    "ru": "Нужен чек?",
+    "kz": "Чек керек пе?",
+    "tags": [
+      "waiter",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4B3.svg"
+  },
+  {
+    "id": 357,
+    "position": "Официант",
+    "section": "work",
+    "category": "Официант: счет и оплата",
+    "type": "phrase",
+    "turkish": "Teşekkür ederiz.",
+    "transliteration": "te-shek-kyr e-de-riz",
+    "ru": "Спасибо.",
+    "kz": "Рахмет.",
+    "tags": [
+      "waiter",
+      "thanks"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F4B3.svg"
+  },
+  {
+    "id": 358,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: напитки",
+    "type": "word",
+    "turkish": "bira",
+    "transliteration": "bi-ra",
+    "ru": "пиво",
+    "kz": "сыра",
+    "tags": [
+      "bar",
+      "beer"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F378.svg"
+  },
+  {
+    "id": 359,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: напитки",
+    "type": "word",
+    "turkish": "şarap",
+    "transliteration": "sha-rap",
+    "ru": "вино",
+    "kz": "шарап",
+    "tags": [
+      "bar",
+      "wine"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F378.svg"
+  },
+  {
+    "id": 360,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: напитки",
+    "type": "word",
+    "turkish": "kokteyl",
+    "transliteration": "kok-teyl",
+    "ru": "коктейль",
+    "kz": "коктейль",
+    "tags": [
+      "bar",
+      "cocktail"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F378.svg"
+  },
+  {
+    "id": 361,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: напитки",
+    "type": "word",
+    "turkish": "meyve suyu",
+    "transliteration": "mey-ve su-yu",
+    "ru": "сок",
+    "kz": "шырын",
+    "tags": [
+      "bar",
+      "juice"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F378.svg"
+  },
+  {
+    "id": 362,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: напитки",
+    "type": "word",
+    "turkish": "buz",
+    "transliteration": "buz",
+    "ru": "лёд",
+    "kz": "мұз",
+    "tags": [
+      "bar",
+      "ice"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F378.svg"
+  },
+  {
+    "id": 363,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: напитки",
+    "type": "word",
+    "turkish": "limon",
+    "transliteration": "li-mon",
+    "ru": "лимон",
+    "kz": "лимон",
+    "tags": [
+      "bar",
+      "lemon"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F378.svg"
+  },
+  {
+    "id": 364,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: напитки",
+    "type": "phrase",
+    "turkish": "Ne içmek istersiniz?",
+    "transliteration": "ne ich-mek is-ter-si-niz",
+    "ru": "Что хотите выпить?",
+    "kz": "Не ішкіңіз келеді?",
+    "tags": [
+      "bar",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F378.svg"
+  },
+  {
+    "id": 365,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: напитки",
+    "type": "phrase",
+    "turkish": "Buz ister misiniz?",
+    "transliteration": "buz is-ter mi-si-niz",
+    "ru": "Добавить лёд?",
+    "kz": "Мұз керек пе?",
+    "tags": [
+      "bar",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F378.svg"
+  },
+  {
+    "id": 366,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: напитки",
+    "type": "phrase",
+    "turkish": "Şeker ister misiniz?",
+    "transliteration": "she-ker is-ter mi-si-niz",
+    "ru": "Добавить сахар?",
+    "kz": "Қант керек пе?",
+    "tags": [
+      "bar",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F378.svg"
+  },
+  {
+    "id": 367,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: напитки",
+    "type": "phrase",
+    "turkish": "Alkolsüz ister misiniz?",
+    "transliteration": "al-kol-syz is-ter mi-si-niz",
+    "ru": "Без алкоголя?",
+    "kz": "Алкогольсіз бе?",
+    "tags": [
+      "bar",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F378.svg"
+  },
+  {
+    "id": 368,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: напитки",
+    "type": "phrase",
+    "turkish": "Hemen hazırlıyorum.",
+    "transliteration": "he-men ha-zyr-ly-yo-rum",
+    "ru": "Сейчас приготовлю.",
+    "kz": "Қазір дайындаймын.",
+    "tags": [
+      "bar"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F378.svg"
+  },
+  {
+    "id": 369,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: обслуживание",
+    "type": "phrase",
+    "turkish": "İçeceğiniz hazır.",
+    "transliteration": "i-che-je-i-niz ha-zyr",
+    "ru": "Ваш напиток готов.",
+    "kz": "Сусыныңыз дайын.",
+    "tags": [
+      "bar"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37A.svg"
+  },
+  {
+    "id": 370,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: обслуживание",
+    "type": "phrase",
+    "turkish": "Başka bir şey?",
+    "transliteration": "bash-ka bir shey",
+    "ru": "Что-нибудь ещё?",
+    "kz": "Тағы бірдеңе?",
+    "tags": [
+      "bar",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37A.svg"
+  },
+  {
+    "id": 371,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: обслуживание",
+    "type": "phrase",
+    "turkish": "Kadeh mi bardak mı?",
+    "transliteration": "ka-deh mi bar-dak my",
+    "ru": "Бокал или стакан?",
+    "kz": "Бокал ма, стақан ба?",
+    "tags": [
+      "bar",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37A.svg"
+  },
+  {
+    "id": 372,
+    "position": "Бар официант",
+    "section": "work",
+    "category": "Бар: обслуживание",
+    "type": "phrase",
+    "turkish": "Soğuk mu olsun?",
+    "transliteration": "so-uk mu ol-sun",
+    "ru": "Сделать холодным?",
+    "kz": "Суық қылайын ба?",
+    "tags": [
+      "bar",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F37A.svg"
+  },
+  {
+    "id": 373,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: активности",
+    "type": "word",
+    "turkish": "etkinlik",
+    "transliteration": "et-kin-lik",
+    "ru": "мероприятие",
+    "kz": "іс-шара",
+    "tags": [
+      "anim",
+      "event"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3CA.svg"
+  },
+  {
+    "id": 374,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: активности",
+    "type": "word",
+    "turkish": "yarışma",
+    "transliteration": "ya-rysh-ma",
+    "ru": "конкурс",
+    "kz": "байқау",
+    "tags": [
+      "anim",
+      "competition"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3CA.svg"
+  },
+  {
+    "id": 375,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: активности",
+    "type": "word",
+    "turkish": "oyun",
+    "transliteration": "o-yun",
+    "ru": "игра",
+    "kz": "ойын",
+    "tags": [
+      "anim",
+      "game"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3CA.svg"
+  },
+  {
+    "id": 376,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: активности",
+    "type": "word",
+    "turkish": "havuz",
+    "transliteration": "ha-vuz",
+    "ru": "бассейн",
+    "kz": "бассейн",
+    "tags": [
+      "anim",
+      "pool"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3CA.svg"
+  },
+  {
+    "id": 377,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: активности",
+    "type": "word",
+    "turkish": "plaj",
+    "transliteration": "plaj",
+    "ru": "пляж",
+    "kz": "жағажай",
+    "tags": [
+      "anim",
+      "beach"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3CA.svg"
+  },
+  {
+    "id": 378,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: активности",
+    "type": "word",
+    "turkish": "dans",
+    "transliteration": "dans",
+    "ru": "танцы",
+    "kz": "би",
+    "tags": [
+      "anim",
+      "dance"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3CA.svg"
+  },
+  {
+    "id": 379,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: активности",
+    "type": "phrase",
+    "turkish": "Havuz oyunlarına katılmak ister misiniz?",
+    "transliteration": "ha-vuz o-yun-la-ry-na ka-tyl-mak is-ter mi-si-niz",
+    "ru": "Хотите участвовать в играх у бассейна?",
+    "kz": "Бассейн ойындарына қатысқыңыз келе ме?",
+    "tags": [
+      "anim",
+      "invitation"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3CA.svg"
+  },
+  {
+    "id": 380,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: активности",
+    "type": "phrase",
+    "turkish": "Dans dersimiz var.",
+    "transliteration": "dans der-si-miz var",
+    "ru": "У нас есть урок танцев.",
+    "kz": "Би сабағымыз бар.",
+    "tags": [
+      "anim",
+      "dance"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3CA.svg"
+  },
+  {
+    "id": 381,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: активности",
+    "type": "phrase",
+    "turkish": "Çocuk kulübü bugün açık.",
+    "transliteration": "cho-juk ku-ly-by bu-gyn a-chyk",
+    "ru": "Детский клуб сегодня открыт.",
+    "kz": "Балалар клубы бүгін ашық.",
+    "tags": [
+      "anim",
+      "kids-club"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3CA.svg"
+  },
+  {
+    "id": 382,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: активности",
+    "type": "phrase",
+    "turkish": "Şimdi başlıyoruz!",
+    "transliteration": "shim-di bash-ly-yo-ruz",
+    "ru": "Мы начинаем!",
+    "kz": "Қазір бастаймыз!",
+    "tags": [
+      "anim"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3CA.svg"
+  },
+  {
+    "id": 383,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: активности",
+    "type": "phrase",
+    "turkish": "Katılmak ücretsiz.",
+    "transliteration": "ka-tyl-mak yk-ret-siz",
+    "ru": "Участие бесплатное.",
+    "kz": "Қатысу тегін.",
+    "tags": [
+      "anim",
+      "free"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3CA.svg"
+  },
+  {
+    "id": 384,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: активности",
+    "type": "phrase",
+    "turkish": "Kazananı tebrik ederiz!",
+    "transliteration": "ka-za-na-ny teb-rik e-de-riz",
+    "ru": "Поздравляем победителя!",
+    "kz": "Жеңімпазды құттықтаймыз!",
+    "tags": [
+      "anim",
+      "congratulations"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3CA.svg"
+  },
+  {
+    "id": 385,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: вечернее шоу",
+    "type": "word",
+    "turkish": "şov",
+    "transliteration": "shov",
+    "ru": "шоу",
+    "kz": "шоу",
+    "tags": [
+      "anim",
+      "show"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3AD.svg"
+  },
+  {
+    "id": 386,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: вечернее шоу",
+    "type": "word",
+    "turkish": "sahne",
+    "transliteration": "sah-ne",
+    "ru": "сцена",
+    "kz": "сахна",
+    "tags": [
+      "anim",
+      "stage"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3AD.svg"
+  },
+  {
+    "id": 387,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: вечернее шоу",
+    "type": "phrase",
+    "turkish": "Şov saat 21:00.",
+    "transliteration": "shov sa-at yir-mi-bir",
+    "ru": "Шоу в 21:00.",
+    "kz": "Шоу 21:00-де.",
+    "tags": [
+      "anim",
+      "show"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3AD.svg"
+  },
+  {
+    "id": 388,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: вечернее шоу",
+    "type": "phrase",
+    "turkish": "Bu akşam özel gösteri var.",
+    "transliteration": "bu ak-sham o-zel gos-te-ri var",
+    "ru": "Сегодня вечером особое представление.",
+    "kz": "Бүгін кешке ерекше көрініс бар.",
+    "tags": [
+      "anim",
+      "show"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3AD.svg"
+  },
+  {
+    "id": 389,
+    "position": "Аниматор",
+    "section": "work",
+    "category": "Анимация: вечернее шоу",
+    "type": "phrase",
+    "turkish": "Davetlisiniz!",
+    "transliteration": "da-vet-li-si-niz",
+    "ru": "Вы приглашены!",
+    "kz": "Сіз шақырылғансыз!",
+    "tags": [
+      "anim",
+      "invitation"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F3AD.svg"
+  },
+  {
+    "id": 390,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Кухня: процессы",
+    "type": "word",
+    "turkish": "pişirmek",
+    "transliteration": "pi-shir-mek",
+    "ru": "готовить",
+    "kz": "дайындау",
+    "tags": [
+      "kitchen",
+      "cooking"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F373.svg"
+  },
+  {
+    "id": 391,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Кухня: процессы",
+    "type": "word",
+    "turkish": "doğramak",
+    "transliteration": "do-ra-mak",
+    "ru": "резать",
+    "kz": "кесу",
+    "tags": [
+      "kitchen",
+      "cutting"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F373.svg"
+  },
+  {
+    "id": 392,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Кухня: процессы",
+    "type": "word",
+    "turkish": "malzeme",
+    "transliteration": "mal-ze-me",
+    "ru": "ингредиенты",
+    "kz": "құрамдас",
+    "tags": [
+      "kitchen",
+      "ingredients"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F373.svg"
+  },
+  {
+    "id": 393,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Кухня: процессы",
+    "type": "phrase",
+    "turkish": "Bugün ne hazırlıyoruz?",
+    "transliteration": "bu-gyn ne ha-zyr-ly-yo-ruz",
+    "ru": "Что готовим сегодня?",
+    "kz": "Бүгін не дайындаймыз?",
+    "tags": [
+      "kitchen",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F373.svg"
+  },
+  {
+    "id": 394,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Кухня: процессы",
+    "type": "phrase",
+    "turkish": "Malzemeler hazır mı?",
+    "transliteration": "mal-ze-me-ler ha-zyr my",
+    "ru": "Ингредиенты готовы?",
+    "kz": "Құрамдастар дайын ба?",
+    "tags": [
+      "kitchen",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F373.svg"
+  },
+  {
+    "id": 395,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Кухня: безопасность",
+    "type": "phrase",
+    "turkish": "Dikkat, sıcak!",
+    "transliteration": "dik-kat sy-jak",
+    "ru": "Осторожно, горячо!",
+    "kz": "Абайлаңыз, ыстық!",
+    "tags": [
+      "kitchen",
+      "warning"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 396,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Кухня: безопасность",
+    "type": "phrase",
+    "turkish": "Dikkat, bıçak!",
+    "transliteration": "dik-kat by-chak",
+    "ru": "Осторожно, нож!",
+    "kz": "Абайлаңыз, пышақ!",
+    "tags": [
+      "kitchen",
+      "warning"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 397,
+    "position": "Помощник повара",
+    "section": "work",
+    "category": "Кухня: безопасность",
+    "type": "phrase",
+    "turkish": "Eldiven giyin!",
+    "transliteration": "el-di-ven gi-yin",
+    "ru": "Наденьте перчатки!",
+    "kz": "Қолғап киіңіз!",
+    "tags": [
+      "kitchen",
+      "safety"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 398,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Хаускипинг: уборка",
+    "type": "phrase",
+    "turkish": "Odanızı temizleyebilir miyim?",
+    "transliteration": "o-da-ny-zy te-miz-le-ye-bi-lir mi-yim",
+    "ru": "Можно убрать номер?",
+    "kz": "Бөлмені тазалай аламын ба?",
+    "tags": [
+      "housekeeping",
+      "cleaning"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F9F9.svg"
+  },
+  {
+    "id": 399,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Хаускипинг: уборка",
+    "type": "phrase",
+    "turkish": "Yeni havlu ister misiniz?",
+    "transliteration": "ye-ni hav-lu is-ter mi-si-niz",
+    "ru": "Нужны новые полотенца?",
+    "kz": "Жаңа сүлгі керек пе?",
+    "tags": [
+      "housekeeping",
+      "towels"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F9F9.svg"
+  },
+  {
+    "id": 400,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Хаускипинг: уборка",
+    "type": "phrase",
+    "turkish": "Şampuan ister misiniz?",
+    "transliteration": "sham-pu-an is-ter mi-si-niz",
+    "ru": "Нужен шампунь?",
+    "kz": "Шампунь керек пе?",
+    "tags": [
+      "housekeeping",
+      "amenities"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F9F9.svg"
+  },
+  {
+    "id": 401,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Хаускипинг: уборка",
+    "type": "phrase",
+    "turkish": "Çarşaf değiştireyim mi?",
+    "transliteration": "char-shaf de-ish-ti-re-yim mi",
+    "ru": "Поменять простыни?",
+    "kz": "Жайманы ауыстырайын ба?",
+    "tags": [
+      "housekeeping",
+      "linens"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F9F9.svg"
+  },
+  {
+    "id": 402,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Хаускипинг: уборка",
+    "type": "phrase",
+    "turkish": "Odayı topladım.",
+    "transliteration": "o-da-yy top-la-dym",
+    "ru": "Я убрал номер.",
+    "kz": "Бөлмені тазаладым.",
+    "tags": [
+      "housekeeping"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F9F9.svg"
+  },
+  {
+    "id": 403,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Хаускипинг: бельё",
+    "type": "word",
+    "turkish": "çarşaf",
+    "transliteration": "char-shaf",
+    "ru": "простыня",
+    "kz": "жайма",
+    "tags": [
+      "housekeeping",
+      "linen"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6CF.svg"
+  },
+  {
+    "id": 404,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Хаускипинг: бельё",
+    "type": "word",
+    "turkish": "yorgan",
+    "transliteration": "yor-gan",
+    "ru": "одеяло",
+    "kz": "көрпе",
+    "tags": [
+      "housekeeping",
+      "blanket"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6CF.svg"
+  },
+  {
+    "id": 405,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Хаускипинг: бельё",
+    "type": "word",
+    "turkish": "yastık",
+    "transliteration": "yas-tyk",
+    "ru": "подушка",
+    "kz": "жастық",
+    "tags": [
+      "housekeeping",
+      "pillow"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6CF.svg"
+  },
+  {
+    "id": 406,
+    "position": "Горничная",
+    "section": "work",
+    "category": "Хаускипинг: бельё",
+    "type": "phrase",
+    "turkish": "Ekstra yorgan ister misiniz?",
+    "transliteration": "eks-tra yor-gan is-ter mi-si-niz",
+    "ru": "Нужно дополнительное одеяло?",
+    "kz": "Қосымша көрпе керек пе?",
+    "tags": [
+      "housekeeping",
+      "question"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F6CF.svg"
+  },
+  {
+    "id": 407,
+    "position": "Уборщик",
+    "section": "work",
+    "category": "Уборка: зоны",
+    "type": "phrase",
+    "turkish": "Lobide temizlik yapıyorum.",
+    "transliteration": "lo-bi-de te-miz-lik ya-py-yo-rum",
+    "ru": "Убираю в лобби.",
+    "kz": "Лоббиде тазалап жатырмын.",
+    "tags": [
+      "cleaning",
+      "lobby"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F9F9.svg"
+  },
+  {
+    "id": 408,
+    "position": "Уборщик",
+    "section": "work",
+    "category": "Уборка: зоны",
+    "type": "phrase",
+    "turkish": "Havuzu temizledim.",
+    "transliteration": "ha-vu-zu te-miz-le-dim",
+    "ru": "Я убрал бассейн.",
+    "kz": "Бассейнді тазаладым.",
+    "tags": [
+      "cleaning",
+      "pool"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F9F9.svg"
+  },
+  {
+    "id": 409,
+    "position": "Уборщик",
+    "section": "work",
+    "category": "Уборка: зоны",
+    "type": "phrase",
+    "turkish": "Restoranı temizliyorum.",
+    "transliteration": "res-to-ra-ny te-miz-li-yo-rum",
+    "ru": "Убираю ресторан.",
+    "kz": "Мейрамхананы тазалап жатырмын.",
+    "tags": [
+      "cleaning",
+      "restaurant"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/1F9F9.svg"
+  },
+  {
+    "id": 410,
+    "position": "Уборщик",
+    "section": "work",
+    "category": "Уборка: предупреждения",
+    "type": "phrase",
+    "turkish": "Dikkat, ıslak zemin!",
+    "transliteration": "dik-kat ys-lak ze-min",
+    "ru": "Осторожно, мокрый пол!",
+    "kz": "Абайлаңыз, дымқыл еден!",
+    "tags": [
+      "cleaning",
+      "warning"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  },
+  {
+    "id": 411,
+    "position": "Уборщик",
+    "section": "work",
+    "category": "Уборка: предупреждения",
+    "type": "phrase",
+    "turkish": "Lütfen buradan geçmeyin.",
+    "transliteration": "lyut-fen bu-ra-dan gech-me-yin",
+    "ru": "Пожалуйста, не проходите здесь.",
+    "kz": "Өтінемін, осыдан өтпеңіз.",
+    "tags": [
+      "cleaning",
+      "warning"
+    ],
+    "imageUrl": "https://cdn.jsdelivr.net/npm/openmoji@16.0.0/color/svg/26A0.svg"
+  }
+]

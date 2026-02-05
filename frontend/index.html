@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Turkish Hotel Phrases</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="config.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="screen active">
+        <div class="loading-content">
+            <div class="loader"></div>
+            <h2>🏨 Turkish Hotel</h2>
+            <p>Загрузка приложения...</p>
+            <button id="reset-settings-btn" style="
+                margin-top: 20px;
+                padding: 10px 20px;
+                background: #dc3545;
+                color: white;
+                border: none;
+                border-radius: 8px;
+                font-size: 14px;
+                cursor: pointer;
+                display: none;
+            " onclick="localStorage.clear(); location.reload();">
+                🔄 Сбросить настройки
+            </button>
+        </div>
+    </div>
+
+    <!-- Onboarding Screen -->
+    <div id="onboarding-screen" class="screen">
+        <div class="onboarding-content">
+            <div class="onboarding-header">
+                <h1>🏨 Turkish Hotel</h1>
+                <p>Учите турецкий язык для работы в отеле</p>
+            </div>
+
+            <div class="onboarding-step" id="language-selection">
+                <h2>Выберите язык перевода</h2>
+                <div class="language-buttons">
+                    <button class="language-btn" data-lang="ru">
+                        <span class="flag">🇷🇺</span>
+                        <span class="text">Русский → Турецкий</span>
+                    </button>
+                    <button class="language-btn" data-lang="kz">
+                        <span class="flag">🇰🇿</span>
+                        <span class="text">Қазақша → Түрікше</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="onboarding-step hidden" id="position-selection">
+                <h2>Выберите вашу позицию</h2>
+                <div class="position-grid" id="positions-list">
+                    <!-- Positions will be loaded dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Screen -->
+    <div id="main-screen" class="screen">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <h1 class="app-title">Turkish Hotel</h1>
+                <button class="icon-btn search-btn" id="search-btn">
+                    <span>🔍</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="nav-tabs">
+            <button class="tab-btn active" data-type="life">
+                <span class="tab-icon">🌍</span>
+                <span class="tab-label">Для жизни</span>
+            </button>
+            <button class="tab-btn" data-type="work">
+                <span class="tab-icon">💼</span>
+                <span class="tab-label">Для работы</span>
+            </button>
+        </nav>
+
+        <!-- Categories -->
+        <div class="content-container">
+            <div class="categories-grid active" id="life-categories">
+                <!-- Life categories will be loaded here -->
+            </div>
+            <div class="categories-grid" id="work-categories">
+                <!-- Work categories will be loaded here -->
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <button class="nav-item active" data-page="home">
+                <span class="nav-icon">🏠</span>
+                <span class="nav-label">Главная</span>
+            </button>
+            <button class="nav-item" data-page="favorites">
+                <span class="nav-icon">⭐</span>
+                <span class="nav-label">Избранное</span>
+            </button>
+            <button class="nav-item" data-page="settings">
+                <span class="nav-icon">⚙️</span>
+                <span class="nav-label">Настройки</span>
+            </button>
+        </nav>
+    </div>
+
+    <!-- Phrases List Screen -->
+    <div id="phrases-screen" class="screen">
+        <header class="app-header">
+            <div class="header-content">
+                <button class="icon-btn back-btn" id="phrases-back-btn">
+                    <span>←</span>
+                </button>
+                <h1 class="app-title" id="phrases-title">Фразы</h1>
+                <button class="icon-btn search-btn" id="phrases-search-btn">
+                    <span>🔍</span>
+                </button>
+            </div>
+        </header>
+
+        <div class="content-container">
+            <div class="phrases-list" id="phrases-list">
+                <!-- Phrases will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Phrase Detail Screen -->
+    <div id="phrase-detail-screen" class="screen">
+        <header class="app-header">
+            <div class="header-content">
+                <button class="icon-btn back-btn" id="detail-back-btn">
+                    <span>←</span>
+                </button>
+                <h1 class="app-title">Детали</h1>
+                <button class="icon-btn favorite-btn" id="detail-favorite-btn">
+                    <span>⭐</span>
+                </button>
+            </div>
+        </header>
+
+        <div class="content-container">
+            <div class="phrase-detail" id="phrase-detail">
+                <!-- Detail content will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Screen -->
+    <div id="search-screen" class="screen">
+        <header class="app-header">
+            <div class="header-content">
+                <button class="icon-btn back-btn" id="search-back-btn">
+                    <span>←</span>
+                </button>
+                <input type="text" class="search-input" id="search-input" placeholder="Поиск фраз...">
+            </div>
+        </header>
+
+        <div class="content-container">
+            <div id="search-results" class="phrases-list">
+                <div class="search-empty">
+                    <span class="empty-icon">🔍</span>
+                    <p>Введите запрос для поиска</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Settings Screen -->
+    <div id="settings-screen" class="screen">
+        <header class="app-header">
+            <div class="header-content">
+                <button class="icon-btn back-btn" id="settings-back-btn">
+                    <span>←</span>
+                </button>
+                <h1 class="app-title">Настройки</h1>
+            </div>
+        </header>
+
+        <div class="content-container">
+            <div class="settings-list">
+                <div class="settings-section">
+                    <h3>Основные</h3>
+                    <button class="settings-item" id="change-language-btn">
+                        <span class="settings-icon">🌐</span>
+                        <div class="settings-text">
+                            <span class="settings-label">Язык перевода</span>
+                            <span class="settings-value" id="current-language">Русский</span>
+                        </div>
+                    </button>
+                    <button class="settings-item" id="change-position-btn">
+                        <span class="settings-icon">💼</span>
+                        <div class="settings-text">
+                            <span class="settings-label">Позиция</span>
+                            <span class="settings-value" id="current-position">Не выбрана</span>
+                        </div>
+                    </button>
+                </div>
+
+                <div class="settings-section">
+                    <h3>О приложении</h3>
+                    <div class="settings-item static">
+                        <span class="settings-icon">ℹ️</span>
+                        <div class="settings-text">
+                            <span class="settings-label">Версия</span>
+                            <span class="settings-value">1.0.0</span>
+                        </div>
+                    </div>
+                    <div class="settings-item static">
+                        <span class="settings-icon">📧</span>
+                        <div class="settings-text">
+                            <span class="settings-label">Поддержка</span>
+                            <span class="settings-value">mielesenn@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="settings-section">
+                    <h3>Отладка</h3>
+                    <button class="settings-item danger" id="reset-all-btn">
+                        <span class="settings-icon">🔄</span>
+                        <div class="settings-text">
+                            <span class="settings-label">Сбросить все настройки</span>
+                            <span class="settings-value">Удалить сохраненные данные</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
